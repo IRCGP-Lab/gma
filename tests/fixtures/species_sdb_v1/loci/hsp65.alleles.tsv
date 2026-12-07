@@ -1,0 +1,11 @@
+allele_id	ref_id	species	subspecies	contig	start	end	strand	length	completeness	copy_count	window_start	window_end	hyb_covered_ranges	amp_covered_ranges	include
+hsp65|GCF_000195955.2|1	GCF_000195955.2	Mycobacterium tuberculosis		NC_000962.3_518608_540230	10001	11623	+	1623	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_009741445.1|1	GCF_009741445.1	Mycobacterium avium	subsp. avium	NZ_CP046507.1_4391957_4413582	10001	11626	-	1626	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_023278525.2|1	GCF_023278525.2	Mycobacterium intracellulare		NZ_CP076382.2_2219173_2240789	10001	11617	+	1617	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_002219285.1|1	GCF_002219285.1	Mycobacterium intracellulare	subsp. chimaera	NZ_CP015278.1_5265642_5287258	10001	11617	-	1617	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_061227025.1|1	GCF_061227025.1	Mycobacterium abscessus	subsp. abscessus	NZ_CM195672.1_3384422_3406044	10001	11623	+	1623	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_003609715.1|1	GCF_003609715.1	Mycobacterium abscessus	subsp. bolletii	NZ_AP018436.1_597160_618782	10001	11623	+	1623	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_000497265.2|1	GCF_000497265.2	Mycobacterium abscessus	subsp. massiliense	NZ_AP014547.1_631860_653482	10001	11623	+	1623	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_000157895.3|1	GCF_000157895.3	Mycobacterium kansasii		NC_022663.1_3952988_3974610	10001	11623	+	1623	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_002086675.1|1	GCF_002086675.1	Mycobacterium persicum		NZ_MVIF01000033.1_35553_48647	10001	11623	+	1623	full	1	165	565	90-831	159-777	yes
+hsp65|GCF_022179545.1|1	GCF_022179545.1	Mycobacterium fortuitum	subsp. fortuitum	NZ_AP025518.1_5530073_5551695	10001	11623	-	1623	full	1	165	565	90-831	159-777	yes

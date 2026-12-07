@@ -1,0 +1,10 @@
+name	canonical_species	name_type	source
+Mycobacterium abscessus	Mycobacterium abscessus	canonical	fixture
+Mycobacterium avium	Mycobacterium avium	canonical	fixture
+Mycobacterium fortuitum	Mycobacterium fortuitum	canonical	fixture
+Mycobacterium intracellulare	Mycobacterium intracellulare	canonical	fixture
+Mycobacterium kansasii	Mycobacterium kansasii	canonical	fixture
+Mycobacterium persicum	Mycobacterium persicum	canonical	fixture
+Mycobacterium tuberculosis	Mycobacterium tuberculosis	canonical	fixture
+Mycobacteroides abscessus	Mycobacterium abscessus	gupta_genus_name	fixture
+Mycolicibacterium fortuitum	Mycobacterium fortuitum	gupta_genus_name	fixture

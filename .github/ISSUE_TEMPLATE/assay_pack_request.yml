@@ -1,0 +1,60 @@
+name: Assay pack request
+description: Ask for the Hyb/Amp assay pack (panel files for gmahyb and gmaamp). WGS does not need it.
+title: "Assay pack request: <affiliation>"
+labels: ["assay-pack-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The Hyb/Amp assay pack holds the panel files that `gmahyb` and `gmaamp` need (Hyb capture BED, Amp primer and
+        insert BEDs, spike-in reference and BEDs). It is not part of the public release. WGS analysis does not
+        need it.
+
+        **Do not write e-mail addresses, phone numbers or any patient information in this issue.** This issue is
+        public. Files are never sent through issues: if the request is accepted, the pack is given by an invitation
+        of your GitHub account to a private repository.
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation
+      description: Institute or laboratory (no personal contact details).
+    validations:
+      required: true
+  - type: dropdown
+    id: assay
+    attributes:
+      label: Assay
+      options:
+        - Hyb
+        - Amp
+        - Hyb and Amp
+    validations:
+      required: true
+  - type: dropdown
+    id: panel
+    attributes:
+      label: Do you have the panel (Hyb capture or Amp primer panel) for your sequencing?
+      options:
+        - "Yes"
+        - "Not yet (planned)"
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose of use
+      description: What you will analyse with the pack (no sample or patient details).
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Terms
+      options:
+        - label: I will use the assay pack for research only.
+          required: true
+        - label: I will not redistribute the assay pack or its files.
+          required: true
+        - label: I will cite GMA in work that uses it.
+          required: true

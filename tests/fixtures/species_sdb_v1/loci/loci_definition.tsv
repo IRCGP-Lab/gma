@@ -1,0 +1,7 @@
+locus	role	h37rv_gene	h37rv_start	h37rv_end	window_name	window_h37rv_start	window_h37rv_end	identity_threshold	separation_threshold	note
+rpoB	primary	rpoB (Rv0667)	759807	763325	region_V	762218	762937	98	1	§89 initial value
+hsp65	primary	groEL2 (Rv0440)	528608	530230	Telenti	528772	529172	97	1	§89 initial value
+ITS	primary	rrs 3' end - rrl 5' start	1473383	1473657	full	1473383	1473657	99	1	§89 initial rule; Sp1/Sp2 region 1473393-1473571
+rrs	supporting	rrs (Rvnr01)	1471846	1473382	full	1471846	1473382	100	1	CLSI: 100% species, 99.0-99.9% genus level
+gyrB	supporting	gyrB (Rv0005)	5240	7267	full	5240	7267	99	1	§89 initial rule
+erm41	wgs_only	M. abscessus erm(41) (SYNTHETIC in this fixture)			full					state: full / truncated / absent (no threshold, as rc1)

@@ -1,0 +1,11 @@
+ref_id	species	subspecies	taxid	ref_status	assembly_level	genome_path	genome_sha256	ani_use	qc_flags
+GCF_000195955.2	Mycobacterium tuberculosis		1773	mtbc_reference	Complete	genomes/GCF_000195955.2.fna.gz	39b3c70cbbd93821356d98277ef6fc93287a8c3479f567568bbfc5ec3312d51f	yes	
+GCF_009741445.1	Mycobacterium avium	subsp. avium	44454	type	Complete	genomes/GCF_009741445.1.fna.gz	d6bcfb3f5bbff1b470d60ab9d933550e4c76d2374fa478959eec2bca442bb346	yes	
+GCF_023278525.2	Mycobacterium intracellulare		1767	type	Complete	genomes/GCF_023278525.2.fna.gz	1313b9c4c6cef9336058a7c49d8294b674b046662dc2efccc9a6b7fb5a536d6b	yes	
+GCF_002219285.1	Mycobacterium intracellulare	subsp. chimaera	222805	type	Complete	genomes/GCF_002219285.1.fna.gz	20682f088c72e3b336add6874eb3f7e6e021c6669d0e78a6599d4f77e1b7c06a	yes	
+GCF_061227025.1	Mycobacterium abscessus	subsp. abscessus	1185650	type	Complete	genomes/GCF_061227025.1.fna.gz	000bfb7dcfb6a055e942a2cb4121dd5d5f2c48f95f4d2253fa5d88ca43a87af9	yes	
+GCF_003609715.1	Mycobacterium abscessus	subsp. bolletii	319705	type	Complete	genomes/GCF_003609715.1.fna.gz	75757dbeebb26e5ea7836c162ee0db84379e938b8b93228fbae16d34592f6d78	yes	
+GCF_000497265.2	Mycobacterium abscessus	subsp. massiliense	1962118	type	Complete	genomes/GCF_000497265.2.fna.gz	653a8e1ea272f9153bb8599bf934b5a7b03c9d6ee33d92a9af163a48ce31017e	yes	
+GCF_000157895.3	Mycobacterium kansasii		1768	type	Complete	genomes/GCF_000157895.3.fna.gz	2a05002293e42b3483d72deb331ebf8dbb18ff7dc91570a4d7407a12b698b6d0	yes	
+GCF_002086675.1	Mycobacterium persicum		1487726	type	Contig	genomes/GCF_002086675.1.fna.gz	d1d5f7494398a4dc1f82a254b5e20ab25c88fa0123d0841144365a65a5cfce73	yes	
+GCF_022179545.1	Mycobacterium fortuitum	subsp. fortuitum	144549	type	Complete	genomes/GCF_022179545.1.fna.gz	14bff5cd93b3e4e4ca5ef4a950d71b2cdac1c1dd4709b7337e780eae79c5540a	yes	

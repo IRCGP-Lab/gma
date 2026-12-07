@@ -1,0 +1,4 @@
+# Keys-off check (v2.2 keys = v2.1.0 behaviour), Amp. Test configuration only (PI 12-03 night decision 19);
+# see keys_off_v2_1_wgs.toml.
+"amp.junction_artefact_action" = "note"
+"upstream.filtered_fastq_fallback" = "none"

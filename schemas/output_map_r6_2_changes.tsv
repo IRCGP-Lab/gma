@@ -1,0 +1,10 @@
+# source: GMA_Codex 7f02d9c00e8db04a6851ff7ee25500f499e09b97:v2db/handoff/handoff_v2db_20261119/v1_to_v2_output_map_r5.tsv; English rendering of r5 plus the r6 changes
+# r6.1: schemas/output_map_r6.tsv (sha256 3cbe86beae8576f9a69761a3e19f0b4e8b6294f358dda6285a03cfdb8eea8bdf) plus the r6.1 changes (§83)
+# r6.2: schemas/output_map_r6_1.tsv (sha256 8a77861ae48c39546f406690b85b1e794eabed48ceeb7a3b37c0bb6ab4ffc963) plus the r6.2 changes (§84(draft))
+change	rows	description	basis
+R6.2-1	Main_lineage; Sub_lineage	Main_lineage / Sub_lineage: lineage hierarchy, Sub lowered to the common ancestor	§84(draft)
+R6.2-2	Lineage_main_score_gap	New summary column Lineage_main_score_gap	§84(draft)
+R6.2-3	Position; VAF	variants.tsv Position and VAF: same-codon haplotype counting	§84(draft)
+R6.2-4	Position; CSQ_check	Silent codon re-split (v2db rule) removed	§84(draft)
+R6.2-5	Large_deletion; Note; sample_id, drug, b_set_from, a_positions	Amp: primer overlap note; amplicon dropout note only; F13 on primer-trimmed depth	§84(draft)
+R6.2-6	Note	drug_calls Note: M. bovis PZA note on the final (lowered) lineage	§84(draft)

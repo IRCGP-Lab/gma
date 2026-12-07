@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gma-core"
+version = "2.2.1"
+description = "GMA v2 shared engine"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"gma_core.resources" = ["pins.toml", "design/*.bed", "design/*.tsv"]
+"gma_core.schemas" = ["*.tsv"]
+"gma_core.report" = ["assets/*.tsv", "assets/fonts/*", "assets/vendor/*", "templates/*"]

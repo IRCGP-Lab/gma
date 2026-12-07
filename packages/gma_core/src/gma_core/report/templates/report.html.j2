@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="{{ d.versions.engine }} report {{ d.versions.report }}">
+<meta name="dcterms.created" content="{{ d.document_time }}">
+<meta name="dcterms.modified" content="{{ d.document_time }}">
+<title>{{ d.sample }} · GMA {{ d.assay }} report</title>
+<style>
+{{ font_css | safe }}
+:root{--ink:#1B1F24;--muted:#4A5563;--line:#D5DBE2;--line2:#E3E7EC;--head:#F6F8FA;--brand:#1F4E79;
+--r-bg:#B42318;--r-ink:#8C1D13;--r-soft:#FDECEA;--s-bg:#E3F4EA;--s-ink:#0B5B37;--s-bd:#3D9A6A;--s-soft:#E7F5EC;
+--u-bg:#EFEAF8;--u-ink:#4B3B7A;--u-bd:#7E6BB5;--u-soft:#F0EDF8;--na-ink:#4A5563;--na-bd:#8A94A0;--na-soft:#EEF1F4;
+--w-bg:#FFF8E6;--w-bd:#E6CC8F;--w-ink:#6B4600}
+*{box-sizing:border-box}
+body{margin:0;background:#EEF1F4;color:var(--ink);font-family:'GMA Sans','Liberation Sans',Arial,sans-serif;font-size:13px}
+.mono{font-family:'GMA Mono','Liberation Mono','Courier New',monospace;font-size:12.5px}
+.page{max-width:1120px;margin:32px auto;background:#fff;border:1px solid var(--line);border-radius:6px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px;padding:28px 36px 20px;border-bottom:3px solid var(--brand)}
+.product{font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--brand)}
+.sample{display:flex;flex-wrap:wrap;align-items:baseline;gap:12px;margin:4px 0}
+.sample span{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--muted)}
+h1{margin:0;font-size:36px;font-weight:700;line-height:1.15;word-break:break-all}
+.meta{font-size:13px;color:var(--muted)}
+.badge{font-size:11px;font-weight:700;padding:4px 10px;border:1px solid #8A5A00;color:var(--w-ink);border-radius:4px;white-space:nowrap}
+header>div:last-child{flex:0 0 auto}
+section{padding:24px 36px 8px}
+h2{margin:0 0 12px;font-size:17px;font-weight:700}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:6px;padding:14px}
+.card .k{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.card .v{font-size:17px;font-weight:700;margin:6px 0}
+.card .x{font-size:12.5px;color:var(--muted)}
+.card.alert{border-color:#E4B5AE;background:#FDF3F1}.card.alert .k,.card.alert .v{color:var(--r-ink)}.card.alert .x{color:#5C2B26}
+.card.warn{border-color:var(--w-bd);background:var(--w-bg)}.card.warn .k,.card.warn .v{color:var(--w-ink)}.card.warn .x{color:#5A4300}
+.card.fail{border-color:#E4B5AE;background:#FDF3F1}.card.fail .k,.card.fail .v{color:var(--r-ink)}
+.banner{margin:16px 36px 0;padding:10px 14px;background:var(--w-bg);border:1px solid var(--w-bd);border-radius:4px;color:#5A4300}
+.circles{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding:16px 14px;border:1px solid var(--line);border-radius:6px}
+.c{display:inline-flex;align-items:center;justify-content:center;width:54px;height:54px;flex:0 0 54px;border-radius:50%;font-size:13px;font-weight:700}
+.c.R{background:var(--r-bg);color:#fff}
+.c.S{background:var(--s-bg);color:var(--s-ink);border:1.5px solid var(--s-bd)}
+.c.U{background:var(--u-bg);color:var(--u-ink);border:1.5px solid var(--u-bd)}
+.c.NA{background:#fff;color:var(--na-ink);border:1.5px dashed var(--na-bd)}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:12px;font-size:12.5px;color:var(--muted)}
+.legend .c{width:14px;height:14px;flex:0 0 14px;margin-right:6px;vertical-align:middle}
+.legend span{display:inline-flex;align-items:center;white-space:nowrap}
+.legend .c.NA{border-width:1px}
+.keys{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:10px;font-size:12px;color:var(--muted)}
+.tbl{border:1px solid var(--line);border-radius:6px;overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th{font-size:11px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);text-align:left;font-weight:700;padding:8px 10px;border-bottom:1px solid #CBD2DA;background:var(--head)}
+td{padding:9px 10px;border-bottom:1px solid var(--line2);vertical-align:top}
+tr.grp td{background:var(--head);font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.04em}
+.call{font-weight:700;padding:2px 8px;border-radius:3px}
+.call.R{color:var(--r-ink);background:var(--r-soft)}.call.S{color:var(--s-ink);background:var(--s-soft)}
+.call.U{color:var(--u-ink);background:var(--u-soft)}.call.NA{color:var(--na-ink);background:var(--na-soft)}
+.dash{color:#6B7480}
+.foot{margin-top:10px;font-size:12px;color:var(--muted)}
+.ev{display:flex;flex-wrap:wrap;gap:8px}
+.ev span{font-size:13px;padding:8px 14px;border-radius:4px;border:1px solid #CBD2DA}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.kv td:first-child{color:var(--muted);width:42%}
+.vers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;font-size:12.5px}
+.vers .k{color:var(--muted)}
+ul{margin:10px 0 0;padding-left:18px;font-size:12.5px;color:var(--muted)}
+li{margin:3px 0}
+.end{padding-bottom:28px}
+.cards.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.lv{border:1px solid #A9C1D9;background:#F2F7FB;border-radius:6px;padding:14px}
+.lv.not{border-color:var(--line);background:#fff}
+.lv .h{display:flex;justify-content:space-between;font-size:11px;font-weight:700;color:var(--brand);text-transform:uppercase;letter-spacing:.04em}
+.lv.not .h{color:var(--muted)}
+.lv .n{font-size:16px;font-weight:700;margin:8px 0 6px}
+.lv .x{font-size:12.5px;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line);border-radius:6px;overflow:hidden;margin-bottom:12px}
+.strip div{padding:14px;color:#6B7480;border-right:1px solid var(--line)}
+.strip div:last-child{border-right:0}
+.strip b{display:block;font-size:12px;margin-bottom:4px}
+.strip .on{background:var(--w-bg);box-shadow:inset 0 0 0 2px #B07A00;color:#5A4300}
+.strip .on b{color:var(--w-ink)}
+.msg{margin-top:12px;padding:10px 14px;background:var(--w-bg);border:1px solid var(--w-bd);border-radius:4px;color:#5A4300}
+.box{padding:14px;border:1px solid var(--line);border-radius:6px;color:var(--muted)}
+.gap{margin-top:12px}
+.print-only{display:none}
+.evbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:8px;font-size:12.5px}
+.evbar select{font:inherit;padding:4px 6px;max-width:100%}
+.igv{border:1px solid var(--line);border-radius:6px;min-height:420px}
+.evgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3mm}
+.evcap{font-size:8pt;margin-bottom:1mm}
+.cov{width:100%;height:auto}
+@media screen and (max-width:760px){.cards,.cards.three,.two,.vers,.strip{grid-template-columns:minmax(0,1fr)}section,header{padding-left:16px;padding-right:16px}.banner{margin-left:16px;margin-right:16px}}
+@page{size:A4;margin:12mm 11mm 14mm;@bottom-right{content:"{{ d.sample }} · page " counter(page) " of " counter(pages);font-family:'GMA Sans','Liberation Sans',sans-serif;font-size:7.5pt;color:#4A5563}}
+@media print{
+.screen-only{display:none}
+.print-only{display:grid}
+body{background:#fff;font-size:8.6pt}
+.page{margin:0;border:0;max-width:none}
+header{padding:0 0 3mm;flex-wrap:nowrap}
+.ev span{font-size:8pt;padding:1.2mm 3mm}
+section{padding:4mm 0 0}
+.banner{margin:3mm 0 0}
+h1{font-size:20pt}h2{font-size:11pt;margin-bottom:2.5mm}
+.cards{gap:2.5mm}.card{padding:2.5mm}.card .v{font-size:10.5pt;margin:1mm 0}.card .x{font-size:8pt}
+.circles{flex-wrap:nowrap;gap:1mm;padding:2.5mm 2mm}
+.c{width:9.2mm;height:9.2mm;flex:0 0 9.2mm;font-size:6.6pt}
+.legend{font-size:8pt;gap:5mm;margin-top:2mm}.legend .c{width:3mm;height:3mm;flex:0 0 3mm}
+th{font-size:7pt;padding:1.4mm 2mm}td{padding:1.4mm 2mm}
+.mono{font-size:8pt}
+.tbl{overflow:visible}
+tr{break-inside:avoid}
+.two{gap:5mm}
+.vers,ul,.foot,.keys{font-size:8pt}
+.end{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+<div>
+<div class="product">{{ d.product_line }}</div>
+<div class="sample"><span>SAMPLE</span><h1>{{ d.sample }}</h1></div>
+<div class="meta">{{ d.time_line }}</div>
+</div>
+<div><span class="badge">RESEARCH USE ONLY</span></div>
+</header>
+
+<section>
+{% set c = d.cards %}
+{% if d.hyb %}{% set h = d.hyb %}
+<div class="cards three">
+<div class="card"><div class="k">Final identification</div><div class="v">{{ h.final.value }}</div><div class="x">{{ h.final.detail }}</div></div>
+<div class="card{% if h.mtbc.tier == 'MTBC_trace' %} warn{% elif h.mtbc.tier == 'mixed_infection_suspected' %} alert{% endif %}"><div class="k">MTBC signal</div><div class="v">{{ h.mtbc.value }}</div><div class="x">{{ h.mtbc.detail }}</div></div>
+<div class="card{% if c.qc.value == 'WARN' %} warn{% elif c.qc.value == 'FAIL' %} fail{% endif %}"><div class="k">Sample QC</div><div class="v">{{ c.qc.value }}</div><div class="x">{{ c.qc.detail }}</div></div>
+</div>
+{% else %}
+<div class="cards">
+<div class="card"><div class="k">Organism</div><div class="v">{{ c.organism.value }}</div><div class="x">{{ c.organism.detail }}</div></div>
+<div class="card{% if c.profile.value not in ('Sensitive', 'N/A', 'Susceptible') %} alert{% endif %}"><div class="k">Resistance profile</div><div class="v">{{ c.profile.value }}</div><div class="x">{{ c.profile.detail }}</div></div>
+<div class="card{% if c.qc.value == 'WARN' %} warn{% elif c.qc.value == 'FAIL' %} fail{% endif %}"><div class="k">Sample QC</div><div class="v">{{ c.qc.value }}</div><div class="x">{{ c.qc.detail }}</div></div>
+<div class="card"><div class="k">Mixed infection</div><div class="v">{{ c.mixed.value }}</div><div class="x">{{ c.mixed.detail }}</div></div>
+</div>
+{% endif %}
+</section>
+{% if d.depth_warning %}<div class="banner">{{ d.depth_warning }}</div>{% endif %}
+{% set ns = namespace(n=0) %}
+
+{% if d.hyb %}{% set h = d.hyb %}
+<section>
+{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Identification by level</h2>
+{% if h.levels %}<div class="cards three">
+{% for lv in h.levels %}<div class="lv{% if lv.status == 'Not met' %} not{% endif %}"><div class="h"><span>{{ lv.level }}</span><span>{{ lv.status }}</span></div><div class="n">{{ lv.name }}</div><div class="x">{{ lv.evidence }}{% if lv.criterion %} · criterion {{ lv.criterion }}{% endif %}</div></div>
+{% endfor %}</div>{% else %}<div class="box">{{ h.levels_empty }}</div>{% endif %}
+{% if h.loci %}<div class="tbl gap"><table>
+<thead><tr><th>Locus</th><th>Best match</th><th>Identity</th><th>Margin to next</th><th>Result</th></tr></thead>
+<tbody>
+{% for r in h.loci %}<tr><td class="mono">{{ r.locus }}{% if r.role != 'primary' %} <span class="dash">({{ r.role }})</span>{% endif %}</td><td>{{ r.best }}</td><td class="mono">{{ r.identity }}</td><td class="mono">{{ r.margin }}</td><td>{{ r.supports }}</td></tr>
+{% endfor %}</tbody></table></div>{% endif %}
+</section>
+
+<section>
+{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. MTBC signal and co-infection</h2>
+{% if h.mtbc.strip %}<div class="strip">{% for t in h.mtbc.strip %}<div{% if t.tier == h.mtbc.tier %} class="on"{% endif %}><b>{{ t.label }}{% if t.tier == h.mtbc.tier %} ← this sample{% endif %}</b>{{ t.rule }}</div>{% endfor %}</div>{% endif %}
+{% if h.mtbc.metrics %}<div class="tbl"><table class="kv"><tbody>
+{% for k, v in h.mtbc.metrics %}<tr><td>{{ k }}</td><td class="mono">{{ v }}</td></tr>
+{% endfor %}</tbody></table></div>{% endif %}
+{% if h.mtbc.message or h.mtbc.caveat %}<div class="msg">{{ h.mtbc.message }}{% if h.mtbc.message and h.mtbc.caveat %} {% endif %}{{ h.mtbc.caveat }}</div>{% endif %}
+</section>
+{% endif %}
+
+{% if d.mtbc %}
+<section>
+<h2>Genotypic drug susceptibility summary</h2>
+<div class="circles">
+{% for x in d.circles %}<span class="c {{ x.state }}" title="{{ x.code }}: {{ state_names[x.state] }}">{{ x.code }}</span>
+{% endfor %}</div>
+<div class="legend">{% for k in ('R', 'S', 'U', 'NA') %}<span><span class="c {{ k }}"></span>{{ state_names[k] }}</span>{% endfor %}</div>
+</section>
+
+<section>
+{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Drug resistance (WHO catalogue v3)</h2>
+<div class="keys"><span><b style="color:var(--r-ink)">R</b> resistant</span><span><b style="color:var(--s-ink)">S</b> no resistance variant detected</span><span><b style="color:var(--u-ink)">U</b> uncertain significance (Group 3)</span><span><b style="color:var(--na-ink)">NA</b> not assessable</span></div>
+<div class="tbl">
+<table>
+<thead><tr><th style="width:22%">Drug</th><th style="width:8%">Call</th><th style="width:34%">Variant · VAF · depth</th><th style="width:12%">WHO group</th><th>Notes</th></tr></thead>
+<tbody>
+{% for group, rows in d.drug_groups.items() %}
+<tr class="grp"><td colspan="5">{{ group }}</td></tr>
+{% for r in rows %}
+<tr><td>{{ r.name }} ({{ r.code }})</td><td><span class="call {{ r.state }}">{{ r.state }}</span></td>
+{% if r.variants %}<td class="mono">{% for v in r.variants %}{% if v.deletion %}{{ v.label }}{% if v.regions %} · {{ v.regions }}{% endif %}{% else %}{{ v.label }} · {{ v.vaf }} · {{ v.depth }}{% endif %}{% if not loop.last %}<br>{% endif %}{% endfor %}</td>
+<td>{% for v in r.variants %}{{ v.who_group }}{% if not loop.last %}<br>{% endif %}{% endfor %}</td>
+{% else %}<td class="dash">—</td><td class="dash">—</td>{% endif %}
+<td>{{ r.notes | join('; ') }}</td></tr>
+{% endfor %}
+{% endfor %}
+</tbody>
+</table>
+</div>
+<div class="foot">Calls based on WHO catalogue v3: Group 1–2 variants and loss-of-function deletions = R. Variants with VAF 0.10–0.75 are called R only when all heteroresistance evidence criteria pass. {{ d.deletion_rule }}</div>
+</section>
+
+<section>
+{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Read evidence for resistance variants</h2>
+<div class="foot" style="margin:0 0 10px">Shown for variants and deletions that determine an R call (WHO Group 1–2, including heteroresistance, and loss-of-function deletions). Group 3 (U) variants are listed in the table only.</div>
+{% set v = d.viewer %}
+{% if d.evidence %}
+{% if v.available %}
+<div class="screen-only">
+<div class="evbar"><label for="ev-select">Variant</label> <select id="ev-select">{% for t in v.targets %}<option>{{ t.label }} · {{ t.drugs }}</option>{% endfor %}</select>
+<span class="dash">Reads near each target (up to {{ max_fragments }} read pairs per target, the same ones every time); deletions show their read depth.</span></div>
+<div id="ev-igv" class="igv"></div>
+<script type="application/json" id="ev-data">{{ {"fasta": v.fasta, "bam": v.bam, "loci": v.targets | map(attribute="locus") | list} | tojson }}</script>
+<script>{{ igv_js | safe }}</script>
+<script>(function(){var d=JSON.parse(document.getElementById("ev-data").textContent),s=document.getElementById("ev-select");igv.createBrowser(document.getElementById("ev-igv"),{reference:{id:"H37Rv",name:"NC_000962.3 (H37Rv)",fastaURL:d.fasta,indexed:false},locus:d.loci[0],showSampleNames:false,tracks:[{type:"alignment",format:"bam",url:d.bam,indexed:false,name:"Reads",displayMode:"EXPANDED"}]}).then(function(b){s.addEventListener("change",function(){b.search(d.loci[s.selectedIndex]);});});})();</script>
+</div>
+<div class="print-only evgrid">{% for t in v.targets %}<div><div class="mono evcap">{{ t.label }} · {{ t.drugs }}</div>{{ t.svg | safe }}</div>{% endfor %}</div>
+{% else %}
+<div class="ev">{% for e in d.evidence %}<span class="mono">{{ e.label }}{% if not e.deletion and e.vaf %} ({{ e.vaf }}){% endif %} · {{ e.drugs | join(', ') }}</span>{% endfor %}</div>
+{% if v.reason %}<div class="dash gap">{{ v.reason }}</div>{% endif %}
+{% endif %}
+{% else %}<div class="dash">No variant determines an R call.</div>{% endif %}
+</section>
+{% else %}
+<section>
+{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Drug resistance</h2>
+<div class="box">{{ d.no_dr }}</div>
+</section>
+{% endif %}
+
+<section>
+<div class="two">
+<div>{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Sample QC</h2><div class="tbl"><table class="kv"><tbody>
+{% for k, v in d.qc_rows %}<tr><td>{{ k }}</td><td>{{ v }}</td></tr>
+{% endfor %}</tbody></table></div></div>
+<div>{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Species and lineage</h2><div class="tbl"><table class="kv"><tbody>
+{% for k, v in d.species_rows %}<tr><td>{{ k }}</td><td>{{ v }}</td></tr>
+{% endfor %}</tbody></table></div></div>
+</div>
+</section>
+
+{% if d.amp %}
+<section>
+{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Amplicon QC</h2>
+<div class="two">
+<div class="tbl"><table class="kv"><tbody>
+{% for k, v in d.amp.rows %}<tr><td>{{ k }}</td><td>{{ v }}</td></tr>
+{% endfor %}</tbody></table></div>
+<div>{% if d.amp.lowest %}<div class="tbl"><table>
+<thead><tr><th>Lowest amplicons</th><th>Interval</th><th>Median depth</th></tr></thead>
+<tbody>{% for a in d.amp.lowest %}<tr><td class="mono">{{ a.amplicon }}</td><td class="mono">{{ a.interval }}</td><td class="mono">{{ a.depth }}×</td></tr>
+{% endfor %}</tbody></table></div>{% else %}<div class="box">No amplicon depth table in this run folder.</div>{% endif %}</div>
+</div>
+</section>
+{% endif %}
+
+<section class="end">
+{% set ns.n = ns.n + 1 %}<h2>{{ ns.n }}. Method, versions and limitations</h2>
+<div class="vers">
+<div><div class="k">Engine</div><div class="mono">{{ d.versions.engine }} · {{ d.versions.commit }}</div><div class="mono">fingerprint {{ d.versions.fingerprint[:12] }}</div></div>
+<div><div class="k">Interpretation DB</div><div class="mono">gma_rdb {{ d.versions.gma_rdb }} ({{ d.versions.mode }})</div></div>
+<div><div class="k">Lineage / species DB</div><div class="mono">gma_ldb {{ d.versions.gma_ldb }} · gma_sdb {{ d.versions.gma_sdb }}</div></div>
+</div>
+{% if d.notes %}<ul>{% for n in d.notes %}<li>Note: {{ n }}</li>{% endfor %}</ul>{% endif %}
+<ul>{% for x in d.limitations %}<li>{{ x }}</li>{% endfor %}</ul>
+</section>
+</div>
+</body>
+</html>

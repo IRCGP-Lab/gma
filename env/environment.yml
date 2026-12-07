@@ -1,0 +1,61 @@
+# GMA v2 development environment (DECISIONS §78 draft).
+#
+# Requirement specification. The resolved, installable lock is
+# env/gma_v2_dev.explicit.txt (conda list --explicit --md5).
+#
+# Channels: conda-forge and bioconda only, strict priority. The defaults
+# channel is never used. Create with:
+#   CONDA_PKGS_DIRS=<package cache> \
+#   conda create -p <prefix> \
+#     --override-channels -c conda-forge -c bioconda --strict-channel-priority \
+#     <dependencies below>
+# Offline re-creation from the lock and the preserved package cache:
+#   CONDA_PKGS_DIRS=<package cache> \
+#   conda create -p <prefix> --offline --file env/gma_v2_dev.explicit.txt
+#
+# v1 tools are pinned to the v1 Candidate A lock
+# (the v1 conda artifact bundle list, membership BOTH/A_ONLY).
+# Non-Python tools are pinned to the v1 build string as well. Python-dependent
+# tools (cutadapt, pysam) are pinned to the v1 version only, because v1 used
+# Python 3.10 builds and v2 uses Python 3.12. See env/TOOL_VERSIONS.tsv.
+name: gma_v2_dev
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  # Python runtime and development tools
+  - conda-forge::python=3.12
+  - conda-forge::pip
+  - conda-forge::setuptools
+  - conda-forge::pytest
+  - conda-forge::ruff
+  - bioconda::pysam=0.23.3
+  # v1 tools (same version as the v1 Candidate A lock)
+  - bioconda::bwa=0.7.19=h577a1d6_1
+  - bioconda::samtools=1.23=h96c455f_0
+  - bioconda::bcftools=1.23=h3a4d415_0
+  - bioconda::htslib=1.23=h566b1c6_0
+  - bioconda::snpeff=5.2=hdfd78af_3
+  - bioconda::snpsift=5.2=hdfd78af_0
+  - bioconda::kraken2=2.17.1=pl5321h077b44d_0
+  - bioconda::bracken=3.1=h9948957_0
+  - bioconda::cutadapt=5.2
+  - bioconda::fastqc=0.12.1=hdfd78af_0
+  - bioconda::bedtools=2.31.1=h13024bc_3
+  - bioconda::seqkit=2.12.0=he881be0_1
+  - conda-forge::parallel=20260122=ha770c72_0
+  - bioconda::multiqc=1.33=pyhdfd78af_0
+  - conda-forge::openjdk=25.0.1=h5755bd7_0
+  - conda-forge::perl=5.32.1=7_hd590300_perl5
+  # species identification (DECISIONS §89; added in step 10 with conda install --freeze-installed,
+  # ca-certificates and certifi held at the lock version; only new packages were added)
+  - bioconda::minimap2=2.31=h118bc1c_0
+  - bioconda::skesa=2.5.1=h077b44d_2
+  - bioconda::skani=0.4.0=hec9b1f2_0
+  # report PDF renderer (v2.2, PI 2026-12-02 question 2: WeasyPrint from conda-forge, one network use for
+  # weasyprint and its dependencies). Added with conda install --freeze-installed into a new prefix
+  # (envs/gma_v2_dev_v22) that was first created offline from the 2.1 lock (identical lock table);
+  # ca-certificates, certifi and openssl were held at the lock version; only new packages were added
+  # (23, env/NETWORK_ACCESS.tsv; logs envs/logs/gma_v2_dev_v22_weasyprint_20261202T000453Z).
+  - conda-forge::weasyprint=70.0=pyh5ded981_0

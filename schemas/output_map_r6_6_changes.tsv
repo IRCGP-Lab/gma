@@ -1,0 +1,11 @@
+# source: GMA_Codex 7f02d9c00e8db04a6851ff7ee25500f499e09b97:v2db/handoff/handoff_v2db_20261119/v1_to_v2_output_map_r5.tsv; English rendering of r5 plus the r6 changes
+# r6.1: schemas/output_map_r6.tsv (sha256 3cbe86beae8576f9a69761a3e19f0b4e8b6294f358dda6285a03cfdb8eea8bdf) plus the r6.1 changes (§83)
+# r6.2: schemas/output_map_r6_1.tsv (sha256 8a77861ae48c39546f406690b85b1e794eabed48ceeb7a3b37c0bb6ab4ffc963) plus the r6.2 changes (§84(draft))
+# r6.3: schemas/output_map_r6_2.tsv (sha256 5ec5784f1df92bb0b1d2678492faaafba1f33e5309ac36e13e7eef72ccf08bf5) plus the r6.3 changes (§84)
+# r6.4: schemas/output_map_r6_3.tsv (sha256 8874434f79b8d77dd9b6fd964be90f90601db5167a1a667e9a216720f19361a8) plus the r6.4 changes (§85)
+# r6.5: schemas/output_map_r6_4.tsv (sha256 e788b385616a7c55f64556dec243c85ad280718f4d7d5cc8925fd88087301d14) plus the r6.5 changes (§88(draft))
+# r6.6: schemas/output_map_r6_5.tsv (sha256 9db3defb0e63b2237b0fd966fa66b089c0987f7c2962ad6f4b0060040750ca49) plus the r6.6 changes (§87; §88; §89)
+change	rows	description	basis
+R6.6-1	Species_call; Species_category; Species_group; Species_evidence; Species_ANI; Species_second; Species_note	Species identification with gma_sdb: Species_call, Species_category, Species_group, Species_evidence, Species_ANI, Species_second, Species_note	§87; §88; §89
+R6.6-2	Species	v1 Species columns stay the first Bracken run; Species_call is the v2 identification	§87; §88; §89
+R6.6-3	11_Species/<s>.species.tsv; 11_Species/<s>.species_detail.tsv; 11_Species/<s>.loci.tsv	Per-sample species files 11_Species/<s>.species.tsv, <s>.species_detail.tsv	§87; §88; §89

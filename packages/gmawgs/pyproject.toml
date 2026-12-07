@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gmawgs"
+version = "2.2.1"
+description = "GMA v2 WGS wrapper (assay defaults and CLI)"
+requires-python = ">=3.12"
+license = "GPL-3.0-or-later"
+dependencies = ["gma-core==2.2.1"]
+
+[project.scripts]
+gmawgs = "gmawgs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+gmawgs = ["profile.toml"]

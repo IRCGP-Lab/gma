@@ -1,0 +1,27 @@
+tool	v2_version	v2_build	v1_version	v1_build	same_version	same_build	used_by_v1_launcher	reason
+bwa	0.7.19	h577a1d6_1	0.7.19	h577a1d6_1	yes	yes	yes	pinned to v1 lock version and build
+samtools	1.23	h96c455f_0	1.23	h96c455f_0	yes	yes	yes	pinned to v1 lock version and build
+bcftools	1.23	h3a4d415_0	1.23	h3a4d415_0	yes	yes	yes	pinned to v1 lock version and build
+htslib	1.23	h566b1c6_0	1.23	h566b1c6_0	yes	yes	yes	pinned to v1 lock version and build; bgzip/tabix and library for samtools/bcftools
+snpeff	5.2	hdfd78af_3	5.2	hdfd78af_3	yes	yes	yes	pinned to v1 lock version and build
+snpsift	5.2	hdfd78af_0	5.2	hdfd78af_0	yes	yes	yes	pinned to v1 lock version and build
+kraken2	2.17.1	pl5321h077b44d_0	2.17.1	pl5321h077b44d_0	yes	yes	yes	pinned to v1 lock version and build
+bracken	3.1	h9948957_0	3.1	h9948957_0	yes	yes	yes	pinned to v1 lock version and build
+cutadapt	5.2	py312hfabe715_2	5.2	py310h1fe012e_0	yes	no	yes	same version; build differs because v2 uses Python 3.12 (v1 build is py310)
+fastqc	0.12.1	hdfd78af_0	0.12.1	hdfd78af_0	yes	yes	yes	pinned to v1 lock version and build
+bedtools	2.31.1	h13024bc_3	2.31.1	h13024bc_3	yes	yes	yes	pinned to v1 lock version and build
+seqkit	2.12.0	he881be0_1	2.12.0	he881be0_1	yes	yes	yes	pinned to v1 lock version and build
+parallel	20260122	ha770c72_0	20260122	ha770c72_0	yes	yes	yes	pinned to v1 lock version and build
+multiqc	1.33	pyhdfd78af_0	1.33	pyhdfd78af_0	yes	yes	yes	pinned to v1 lock version and build
+openjdk	25.0.1	h5755bd7_0	25.0.1	h5755bd7_0	yes	yes	yes	pinned to v1 lock version and build; runtime for snpEff/SnpSift/FastQC
+perl	5.32.1	7_hd590300_perl5	5.32.1	7_hd590300_perl5	yes	yes	yes	pinned to v1 lock version and build; runtime for bwa/bcftools/kraken2/FastQC
+python	3.12.16	h5f976f7_0_cpython	3.10.19	h3c07f61_3_cpython	no	no	yes	TASK A-1 requires Python 3.12 for v2; v1 lock uses 3.10
+pysam	0.23.3	py312hf5ad864_3	0.23.3	py310h64e62c9_1	yes	no	no	same version; build differs because v2 uses Python 3.12 (v1 build is py310)
+libdeflate	1.26	h351257e_0	1.22	hb9d3cd8_0	no	no	no	not a v1 tool; pysam 0.23.3 py312 build _3 requires libdeflate >=1.25 (v1 had 1.22). htslib 1.23 build is identical to v1 (repodata allows libdeflate <1.27). BGZF-compressed bytes may differ from v1; decompressed content is not affected
+pytest	9.2.0	pyhc364b38_1	not_in_v1_lock	-	no	no	no	not in v1 lock; v2 development only
+ruff	0.17.6	hf19af3b_0	not_in_v1_lock	-	no	no	no	not in v1 lock; v2 development only
+minimap2	2.31	h118bc1c_0	not_in_v1_lock	-	no	no	no	not in v1 lock; species locus competitive alignment (§89, step 10)
+skesa	2.5.1	h077b44d_2	not_in_v1_lock	-	no	no	no	not in v1 lock; WGS assembly for ANI (§89, step 10)
+skani	0.4.0	hec9b1f2_0	not_in_v1_lock	-	no	no	no	not in v1 lock; WGS ANI against gma_sdb genomes (§89, step 10)
+blast	2.17.0	hb02a186_1	not_in_v1_lock	-	no	no	no	already in the lock as a dependency; blastn identity of the locus consensus (§89, step 10)
+weasyprint	70.0	pyh5ded981_0	not_in_v1_lock	-	no	no	no	not in v1 lock (v1 PDF: reportlab); v2.2 report PDF printed from the report HTML (PI 2026-12-02 question 2); with pango 1.58.2 and 21 other new dependencies

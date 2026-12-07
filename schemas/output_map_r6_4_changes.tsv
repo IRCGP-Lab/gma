@@ -1,0 +1,12 @@
+# source: GMA_Codex 7f02d9c00e8db04a6851ff7ee25500f499e09b97:v2db/handoff/handoff_v2db_20261119/v1_to_v2_output_map_r5.tsv; English rendering of r5 plus the r6 changes
+# r6.1: schemas/output_map_r6.tsv (sha256 3cbe86beae8576f9a69761a3e19f0b4e8b6294f358dda6285a03cfdb8eea8bdf) plus the r6.1 changes (§83)
+# r6.2: schemas/output_map_r6_1.tsv (sha256 8a77861ae48c39546f406690b85b1e794eabed48ceeb7a3b37c0bb6ab4ffc963) plus the r6.2 changes (§84(draft))
+# r6.3: schemas/output_map_r6_2.tsv (sha256 5ec5784f1df92bb0b1d2678492faaafba1f33e5309ac36e13e7eef72ccf08bf5) plus the r6.3 changes (§84)
+# r6.4: schemas/output_map_r6_3.tsv (sha256 8874434f79b8d77dd9b6fd964be90f90601db5167a1a667e9a216720f19361a8) plus the r6.4 changes (§85)
+change	rows	description	basis
+R6.4-1	<DRUG>_gDST; Note; Position; Note; sample_id, drug, b_set_from, a_positions	F13 option D default for WGS and Hyb (R from DP 10, note 'Low depth (DP=<x>)'; absence 10)	§85
+R6.4-2	Note (WHO depth QC); WHO_depth_QC; Genome_median_depth; Genome_20X_rate	WGS sample depth QC (WHO): WHO_depth_QC, Genome_median_depth, Genome_20X_rate; Note	§85
+R6.4-3	Target_median_depth; Target_20X_rate	Hyb / Amp target depth metrics: Target_median_depth, Target_20X_rate (reference only)	§85
+R6.4-4	Variant; NC_Change	MNV nomenclature c.<start>_<end>del<ref>ins<alt>	§85
+R6.4-5	Large_deletion; <DRUG>_gDST	LoF supplement: large deletion left out for WGS and Hyb; Hyb deletions inside the capture	§85
+R6.4-6	Note	Haplotype: fragments with a non-candidate base leave the codon count	§85

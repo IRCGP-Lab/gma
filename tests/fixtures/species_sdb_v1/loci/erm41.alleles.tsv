@@ -1,0 +1,4 @@
+allele_id	ref_id	species	subspecies	contig	start	end	strand	length	completeness	copy_count	window_start	window_end	hyb_covered_ranges	amp_covered_ranges	include
+erm41|GCF_061227025.1|1	GCF_061227025.1	Mycobacterium abscessus	subsp. abscessus	erm41_synthetic_contig	2001	2522	+	522	full	1					yes
+erm41|GCF_003609715.1|1	GCF_003609715.1	Mycobacterium abscessus	subsp. bolletii	erm41_synthetic_contig	2001	2522	+	522	full	1					yes
+erm41|GCF_000497265.2|1	GCF_000497265.2	Mycobacterium abscessus	subsp. massiliense	erm41_synthetic_contig	2001	2246	+	246	truncated	1					yes

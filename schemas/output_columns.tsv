@@ -1,0 +1,389 @@
+file	assay	position	column	r5_line	change	v1_column
+gDST_summary.tsv	WGS	1	Sample	2	rule	Sample
+gDST_summary.tsv	WGS	2	Species	3	rule	Species
+gDST_summary.tsv	WGS	3	Species_Reads	4	unchanged	Species_Reads
+gDST_summary.tsv	WGS	4	Species_Fraction	5	unchanged	Species_Fraction
+gDST_summary.tsv	WGS	5	Species_call	r6.6	new	
+gDST_summary.tsv	WGS	6	Species_category	r6.6	new	
+gDST_summary.tsv	WGS	7	Species_group	r6.6	new	
+gDST_summary.tsv	WGS	8	Species_evidence	r6.6	new	
+gDST_summary.tsv	WGS	9	Species_ANI	r6.6	new	
+gDST_summary.tsv	WGS	10	Species_second	r6.6	new	
+gDST_summary.tsv	WGS	11	Species_note	r6.6	new	
+gDST_summary.tsv	WGS	12	Species_erm41_state	r6.7	new	
+gDST_summary.tsv	WGS	13	Species_level	r6.14	new	
+gDST_summary.tsv	WGS	14	Species_level_score	r6.14	new	
+gDST_summary.tsv	WGS	15	Species_candidates	r6.14	new	
+gDST_summary.tsv	WGS	16	Species_confidence	r6.14	new	
+gDST_summary.tsv	WGS	17	Mixed_infection_status	r6.14	new	
+gDST_summary.tsv	WGS	18	Classified_rate	6	new	
+gDST_summary.tsv	WGS	19	Main_lineage	7	unchanged	Main_lineage
+gDST_summary.tsv	WGS	20	Sub_lineage	8	unchanged	Sub_lineage
+gDST_summary.tsv	WGS	21	Lineage_score	r6.1	new	
+gDST_summary.tsv	WGS	22	Lineage_second	r6.1	new	
+gDST_summary.tsv	WGS	23	Lineage_score_gap	r6.1	new	
+gDST_summary.tsv	WGS	24	Lineage_main_score_gap	r6.2	new	
+gDST_summary.tsv	WGS	25	Lineage_markers_used	r6.1	new	
+gDST_summary.tsv	WGS	26	Spoligotype	9	unchanged	Spoligotype
+gDST_summary.tsv	WGS	27	DR_Type	10	values	DR_Type
+gDST_summary.tsv	WGS	28	Note	11	new	
+gDST_summary.tsv	WGS	29	Total_reads_raw	12	unchanged	Total_reads_raw
+gDST_summary.tsv	WGS	30	Total_bases_raw	13	format	Total_bases_raw
+gDST_summary.tsv	WGS	31	Q30_reads_rate_raw	14	unchanged	Q30_reads_rate_raw
+gDST_summary.tsv	WGS	32	Q30_bases_rate_raw	15	new	
+gDST_summary.tsv	WGS	33	Total_reads_filtered	16	unchanged	Total_reads_filtered
+gDST_summary.tsv	WGS	34	Total_bases_filtered	17	format	Total_bases_filtered
+gDST_summary.tsv	WGS	35	Q30_reads_rate_filtered	18	unchanged	Q30_reads_rate_filtered
+gDST_summary.tsv	WGS	36	Q30_bases_rate_filtered	19	new	
+gDST_summary.tsv	WGS	37	Coverage_depth	20	unchanged	Coverage_depth
+gDST_summary.tsv	WGS	38	1X_coverage_rate	21	unchanged	1X_coverage_rate
+gDST_summary.tsv	WGS	39	50X_coverage_rate	22	unchanged	50X_coverage_rate
+gDST_summary.tsv	WGS	40	100X_coverage_rate	23	unchanged	100X_coverage_rate
+gDST_summary.tsv	WGS	41	Mapped_reads	24	unchanged	Mapped_reads
+gDST_summary.tsv	WGS	42	Mapped_rate	25	unchanged	Mapped_rate
+gDST_summary.tsv	WGS	43	Mapping_quality	27	unchanged	Mapping_quality
+gDST_summary.tsv	WGS	44	Duplicated_reads	34	fix	Duplicated_reads
+gDST_summary.tsv	WGS	45	Duplication_rate	35	fix	Duplication_rate
+gDST_summary.tsv	WGS	46	Read_length	28	unchanged	Read_length
+gDST_summary.tsv	WGS	47	Insert_size	29	unchanged	Insert_size
+gDST_summary.tsv	WGS	48	Base_quality	30	unchanged	Base_quality
+gDST_summary.tsv	WGS	49	QC_Status	36	renamed	WGS_QC
+gDST_summary.tsv	WGS	50	WHO_depth_QC	r6.4	new	
+gDST_summary.tsv	WGS	51	Genome_median_depth	r6.4	new	
+gDST_summary.tsv	WGS	52	Genome_20X_rate	r6.4	new	
+gDST_summary.tsv	WGS	53	Interpretation_mode	37	new	
+gDST_summary.tsv	WGS	54	RAV_count	38	semantics	RAV_count
+gDST_summary.tsv	WGS	55	Other_variant_count	39	semantics	Other_variant_count
+gDST_summary.tsv	WGS	56	Large_deletion	40	unchanged	Large_deletion
+gDST_summary.tsv	WGS	57	RIF_Mutation	41	format	
+gDST_summary.tsv	WGS	58	INH_Mutation	41	format	
+gDST_summary.tsv	WGS	59	EMB_Mutation	41	format	
+gDST_summary.tsv	WGS	60	PZA_Mutation	41	format	
+gDST_summary.tsv	WGS	61	LFX_Mutation	41	format	
+gDST_summary.tsv	WGS	62	MFX_Mutation	41	format	
+gDST_summary.tsv	WGS	63	BDQ_Mutation	41	format	
+gDST_summary.tsv	WGS	64	LZD_Mutation	41	format	
+gDST_summary.tsv	WGS	65	CFZ_Mutation	41	format	
+gDST_summary.tsv	WGS	66	CYC_Mutation	41	format	
+gDST_summary.tsv	WGS	67	DLM_Mutation	41	format	
+gDST_summary.tsv	WGS	68	AMK_Mutation	41	format	
+gDST_summary.tsv	WGS	69	STM_Mutation	41	format	
+gDST_summary.tsv	WGS	70	ETO_Mutation	41	format	
+gDST_summary.tsv	WGS	71	PAS_Mutation	41	format	
+gDST_summary.tsv	WGS	72	PMD_Mutation	41	format	
+gDST_summary.tsv	WGS	73	RPT_Mutation	41	format	
+gDST_summary.tsv	WGS	74	PTO_Mutation	41	format	
+gDST_summary.tsv	WGS	75	TRD_Mutation	41	format	
+gDST_summary.tsv	WGS	76	KAN_Mutation	41	format	
+gDST_summary.tsv	WGS	77	CAP_Mutation	41	format	
+gDST_summary.tsv	WGS	78	RIF_gDST	42	values	
+gDST_summary.tsv	WGS	79	INH_gDST	42	values	
+gDST_summary.tsv	WGS	80	EMB_gDST	42	values	
+gDST_summary.tsv	WGS	81	PZA_gDST	42	values	
+gDST_summary.tsv	WGS	82	LFX_gDST	42	values	
+gDST_summary.tsv	WGS	83	MFX_gDST	42	values	
+gDST_summary.tsv	WGS	84	BDQ_gDST	42	values	
+gDST_summary.tsv	WGS	85	LZD_gDST	42	values	
+gDST_summary.tsv	WGS	86	CFZ_gDST	42	values	
+gDST_summary.tsv	WGS	87	CYC_gDST	42	values	
+gDST_summary.tsv	WGS	88	DLM_gDST	42	values	
+gDST_summary.tsv	WGS	89	AMK_gDST	42	values	
+gDST_summary.tsv	WGS	90	STM_gDST	42	values	
+gDST_summary.tsv	WGS	91	ETO_gDST	42	values	
+gDST_summary.tsv	WGS	92	PAS_gDST	42	values	
+gDST_summary.tsv	WGS	93	PMD_gDST	42	values	
+gDST_summary.tsv	WGS	94	RPT_gDST	42	values	
+gDST_summary.tsv	WGS	95	PTO_gDST	42	values	
+gDST_summary.tsv	WGS	96	TRD_gDST	42	values	
+gDST_summary.tsv	WGS	97	KAN_gDST	42	values	
+gDST_summary.tsv	WGS	98	CAP_gDST	42	values	
+variants.tsv	WGS	1	Sample	52	unchanged	Sample
+variants.tsv	WGS	2	Position	53	format	Position
+variants.tsv	WGS	3	REF	54	format	REF
+variants.tsv	WGS	4	ALT	55	format	ALT
+variants.tsv	WGS	5	Depth	56	unchanged	Depth
+variants.tsv	WGS	6	VAF	57	unchanged	VAF
+variants.tsv	WGS	7	Variant	58	new	
+variants.tsv	WGS	8	Other_names	59	new	
+variants.tsv	WGS	9	Variant_type	60	semantics	Variant_type
+variants.tsv	WGS	10	Gene	61	semantics	Gene
+variants.tsv	WGS	11	Gene_ID	62	semantics	Gene_ID
+variants.tsv	WGS	12	NC_Change	63	semantics	NC_Change
+variants.tsv	WGS	13	AA_change	64	semantics	AA_change
+variants.tsv	WGS	14	RAV	65	semantics	RAV
+variants.tsv	WGS	15	Drug	66	semantics	Drug
+variants.tsv	WGS	16	WHO_group	67	semantics	WHO_group
+variants.tsv	WGS	17	Evidence_level	68	new	
+variants.tsv	WGS	18	Resistance_level	69	new	
+variants.tsv	WGS	19	Overlap_level	70	values	Overlap_level
+variants.tsv	WGS	20	Note	71	semantics	Note
+variants.tsv	WGS	21	CSQ_check	72	new	
+variants.tsv	WGS	22	Reported	73	new	
+drug_calls.tsv	WGS	1	Sample	45	new	
+drug_calls.tsv	WGS	2	Drug	46	new	
+drug_calls.tsv	WGS	3	gDST	47	new	
+drug_calls.tsv	WGS	4	Evidence_level	48	new	
+drug_calls.tsv	WGS	5	Resistance_level	49	new	
+drug_calls.tsv	WGS	6	Mutation	50	new	
+drug_calls.tsv	WGS	7	Note	51	new	
+gDST_summary.tsv	Hyb	1	Sample	2	rule	Sample
+gDST_summary.tsv	Hyb	2	Species	3	rule	Species
+gDST_summary.tsv	Hyb	3	Species_Reads	4	unchanged	Species_Reads
+gDST_summary.tsv	Hyb	4	Species_Fraction	5	unchanged	Species_Fraction
+gDST_summary.tsv	Hyb	5	Species_call	r6.6	new	
+gDST_summary.tsv	Hyb	6	Species_category	r6.6	new	
+gDST_summary.tsv	Hyb	7	Species_group	r6.6	new	
+gDST_summary.tsv	Hyb	8	Species_evidence	r6.6	new	
+gDST_summary.tsv	Hyb	9	Species_ANI	r6.6	new	
+gDST_summary.tsv	Hyb	10	Species_second	r6.6	new	
+gDST_summary.tsv	Hyb	11	Species_note	r6.6	new	
+gDST_summary.tsv	Hyb	12	Species_erm41_state	r6.7	new	
+gDST_summary.tsv	Hyb	13	Species_level	r6.14	new	
+gDST_summary.tsv	Hyb	14	Species_level_score	r6.14	new	
+gDST_summary.tsv	Hyb	15	Species_candidates	r6.14	new	
+gDST_summary.tsv	Hyb	16	Species_confidence	r6.14	new	
+gDST_summary.tsv	Hyb	17	Mixed_infection_status	r6.14	new	
+gDST_summary.tsv	Hyb	18	Classified_rate	6	new	
+gDST_summary.tsv	Hyb	19	Main_lineage	7	unchanged	Main_lineage
+gDST_summary.tsv	Hyb	20	Sub_lineage	8	unchanged	Sub_lineage
+gDST_summary.tsv	Hyb	21	Lineage_score	r6.1	new	
+gDST_summary.tsv	Hyb	22	Lineage_second	r6.1	new	
+gDST_summary.tsv	Hyb	23	Lineage_score_gap	r6.1	new	
+gDST_summary.tsv	Hyb	24	Lineage_main_score_gap	r6.2	new	
+gDST_summary.tsv	Hyb	25	Lineage_markers_used	r6.1	new	
+gDST_summary.tsv	Hyb	26	Spoligotype	9	unchanged	Spoligotype
+gDST_summary.tsv	Hyb	27	DR_Type	10	values	DR_Type
+gDST_summary.tsv	Hyb	28	Note	11	new	
+gDST_summary.tsv	Hyb	29	Total_reads_raw	12	unchanged	Total_reads_raw
+gDST_summary.tsv	Hyb	30	Total_bases_raw	13	format	Total_bases_raw
+gDST_summary.tsv	Hyb	31	Q30_reads_rate_raw	14	unchanged	Q30_reads_rate_raw
+gDST_summary.tsv	Hyb	32	Q30_bases_rate_raw	15	new	
+gDST_summary.tsv	Hyb	33	Total_reads_filtered	16	unchanged	Total_reads_filtered
+gDST_summary.tsv	Hyb	34	Total_bases_filtered	17	format	Total_bases_filtered
+gDST_summary.tsv	Hyb	35	Q30_reads_rate_filtered	18	unchanged	Q30_reads_rate_filtered
+gDST_summary.tsv	Hyb	36	Q30_bases_rate_filtered	19	new	
+gDST_summary.tsv	Hyb	37	Coverage_depth	20	unchanged	Coverage_depth
+gDST_summary.tsv	Hyb	38	1X_coverage_rate	21	unchanged	1X_coverage_rate
+gDST_summary.tsv	Hyb	39	50X_coverage_rate	22	unchanged	50X_coverage_rate
+gDST_summary.tsv	Hyb	40	100X_coverage_rate	23	unchanged	100X_coverage_rate
+gDST_summary.tsv	Hyb	41	Mapped_reads	24	unchanged	Mapped_reads
+gDST_summary.tsv	Hyb	42	Mapped_rate	25	unchanged	Mapped_rate
+gDST_summary.tsv	Hyb	43	On_Target_Rate	26	unchanged	On_Target_Rate
+gDST_summary.tsv	Hyb	44	Mapping_quality	27	unchanged	Mapping_quality
+gDST_summary.tsv	Hyb	45	Duplicated_reads	34	fix	Duplicated_reads
+gDST_summary.tsv	Hyb	46	Duplication_rate	35	fix	Duplication_rate
+gDST_summary.tsv	Hyb	47	Read_length	28	unchanged	Read_length
+gDST_summary.tsv	Hyb	48	Insert_size	29	unchanged	Insert_size
+gDST_summary.tsv	Hyb	49	Base_quality	30	unchanged	Base_quality
+gDST_summary.tsv	Hyb	50	SpikeIn_1_Depth	31	unchanged	SpikeIn_1_Depth
+gDST_summary.tsv	Hyb	51	SpikeIn_2_Depth	32	unchanged	SpikeIn_2_Depth
+gDST_summary.tsv	Hyb	52	SpikeIn_3_Depth	33	unchanged	SpikeIn_3_Depth
+gDST_summary.tsv	Hyb	53	QC_Status	36	renamed	WGS_QC
+gDST_summary.tsv	Hyb	54	Target_median_depth	r6.4	new	
+gDST_summary.tsv	Hyb	55	Target_20X_rate	r6.4	new	
+gDST_summary.tsv	Hyb	56	Interpretation_mode	37	new	
+gDST_summary.tsv	Hyb	57	RAV_count	38	semantics	RAV_count
+gDST_summary.tsv	Hyb	58	Other_variant_count	39	semantics	Other_variant_count
+gDST_summary.tsv	Hyb	59	Large_deletion	40	unchanged	Large_deletion
+gDST_summary.tsv	Hyb	60	RIF_Mutation	41	format	
+gDST_summary.tsv	Hyb	61	INH_Mutation	41	format	
+gDST_summary.tsv	Hyb	62	EMB_Mutation	41	format	
+gDST_summary.tsv	Hyb	63	PZA_Mutation	41	format	
+gDST_summary.tsv	Hyb	64	LFX_Mutation	41	format	
+gDST_summary.tsv	Hyb	65	MFX_Mutation	41	format	
+gDST_summary.tsv	Hyb	66	BDQ_Mutation	41	format	
+gDST_summary.tsv	Hyb	67	LZD_Mutation	41	format	
+gDST_summary.tsv	Hyb	68	CFZ_Mutation	41	format	
+gDST_summary.tsv	Hyb	69	CYC_Mutation	41	format	
+gDST_summary.tsv	Hyb	70	DLM_Mutation	41	format	
+gDST_summary.tsv	Hyb	71	AMK_Mutation	41	format	
+gDST_summary.tsv	Hyb	72	STM_Mutation	41	format	
+gDST_summary.tsv	Hyb	73	ETO_Mutation	41	format	
+gDST_summary.tsv	Hyb	74	PAS_Mutation	41	format	
+gDST_summary.tsv	Hyb	75	PMD_Mutation	41	format	
+gDST_summary.tsv	Hyb	76	RPT_Mutation	41	format	
+gDST_summary.tsv	Hyb	77	PTO_Mutation	41	format	
+gDST_summary.tsv	Hyb	78	TRD_Mutation	41	format	
+gDST_summary.tsv	Hyb	79	KAN_Mutation	41	format	
+gDST_summary.tsv	Hyb	80	CAP_Mutation	41	format	
+gDST_summary.tsv	Hyb	81	RIF_gDST	42	values	
+gDST_summary.tsv	Hyb	82	INH_gDST	42	values	
+gDST_summary.tsv	Hyb	83	EMB_gDST	42	values	
+gDST_summary.tsv	Hyb	84	PZA_gDST	42	values	
+gDST_summary.tsv	Hyb	85	LFX_gDST	42	values	
+gDST_summary.tsv	Hyb	86	MFX_gDST	42	values	
+gDST_summary.tsv	Hyb	87	BDQ_gDST	42	values	
+gDST_summary.tsv	Hyb	88	LZD_gDST	42	values	
+gDST_summary.tsv	Hyb	89	CFZ_gDST	42	values	
+gDST_summary.tsv	Hyb	90	CYC_gDST	42	values	
+gDST_summary.tsv	Hyb	91	DLM_gDST	42	values	
+gDST_summary.tsv	Hyb	92	AMK_gDST	42	values	
+gDST_summary.tsv	Hyb	93	STM_gDST	42	values	
+gDST_summary.tsv	Hyb	94	ETO_gDST	42	values	
+gDST_summary.tsv	Hyb	95	PAS_gDST	42	values	
+gDST_summary.tsv	Hyb	96	PMD_gDST	42	values	
+gDST_summary.tsv	Hyb	97	RPT_gDST	42	values	
+gDST_summary.tsv	Hyb	98	PTO_gDST	42	values	
+gDST_summary.tsv	Hyb	99	TRD_gDST	42	values	
+gDST_summary.tsv	Hyb	100	KAN_gDST	42	values	
+gDST_summary.tsv	Hyb	101	CAP_gDST	42	values	
+variants.tsv	Hyb	1	Sample	52	unchanged	Sample
+variants.tsv	Hyb	2	Position	53	format	Position
+variants.tsv	Hyb	3	REF	54	format	REF
+variants.tsv	Hyb	4	ALT	55	format	ALT
+variants.tsv	Hyb	5	Depth	56	unchanged	Depth
+variants.tsv	Hyb	6	VAF	57	unchanged	VAF
+variants.tsv	Hyb	7	Variant	58	new	
+variants.tsv	Hyb	8	Other_names	59	new	
+variants.tsv	Hyb	9	Variant_type	60	semantics	Variant_type
+variants.tsv	Hyb	10	Gene	61	semantics	Gene
+variants.tsv	Hyb	11	Gene_ID	62	semantics	Gene_ID
+variants.tsv	Hyb	12	NC_Change	63	semantics	NC_Change
+variants.tsv	Hyb	13	AA_change	64	semantics	AA_change
+variants.tsv	Hyb	14	RAV	65	semantics	RAV
+variants.tsv	Hyb	15	Drug	66	semantics	Drug
+variants.tsv	Hyb	16	WHO_group	67	semantics	WHO_group
+variants.tsv	Hyb	17	Evidence_level	68	new	
+variants.tsv	Hyb	18	Resistance_level	69	new	
+variants.tsv	Hyb	19	Overlap_level	70	values	Overlap_level
+variants.tsv	Hyb	20	Note	71	semantics	Note
+variants.tsv	Hyb	21	CSQ_check	72	new	
+variants.tsv	Hyb	22	Reported	73	new	
+drug_calls.tsv	Hyb	1	Sample	45	new	
+drug_calls.tsv	Hyb	2	Drug	46	new	
+drug_calls.tsv	Hyb	3	gDST	47	new	
+drug_calls.tsv	Hyb	4	Evidence_level	48	new	
+drug_calls.tsv	Hyb	5	Resistance_level	49	new	
+drug_calls.tsv	Hyb	6	Mutation	50	new	
+drug_calls.tsv	Hyb	7	Note	51	new	
+gDST_summary.tsv	Amp	1	Sample	2	rule	Sample
+gDST_summary.tsv	Amp	2	Species	3	rule	Species
+gDST_summary.tsv	Amp	3	Species_Reads	4	unchanged	Species_Reads
+gDST_summary.tsv	Amp	4	Species_Fraction	5	unchanged	Species_Fraction
+gDST_summary.tsv	Amp	5	Species_call	r6.6	new	
+gDST_summary.tsv	Amp	6	Species_category	r6.6	new	
+gDST_summary.tsv	Amp	7	Species_group	r6.6	new	
+gDST_summary.tsv	Amp	8	Species_evidence	r6.6	new	
+gDST_summary.tsv	Amp	9	Species_ANI	r6.6	new	
+gDST_summary.tsv	Amp	10	Species_second	r6.6	new	
+gDST_summary.tsv	Amp	11	Species_note	r6.6	new	
+gDST_summary.tsv	Amp	12	Species_erm41_state	r6.7	new	
+gDST_summary.tsv	Amp	13	Species_level	r6.14	new	
+gDST_summary.tsv	Amp	14	Species_level_score	r6.14	new	
+gDST_summary.tsv	Amp	15	Species_candidates	r6.14	new	
+gDST_summary.tsv	Amp	16	Species_confidence	r6.14	new	
+gDST_summary.tsv	Amp	17	Mixed_infection_status	r6.14	new	
+gDST_summary.tsv	Amp	18	Classified_rate	6	new	
+gDST_summary.tsv	Amp	19	Main_lineage	7	unchanged	Main_lineage
+gDST_summary.tsv	Amp	20	Sub_lineage	8	unchanged	Sub_lineage
+gDST_summary.tsv	Amp	21	Lineage_score	r6.1	new	
+gDST_summary.tsv	Amp	22	Lineage_second	r6.1	new	
+gDST_summary.tsv	Amp	23	Lineage_score_gap	r6.1	new	
+gDST_summary.tsv	Amp	24	Lineage_main_score_gap	r6.2	new	
+gDST_summary.tsv	Amp	25	Lineage_markers_used	r6.1	new	
+gDST_summary.tsv	Amp	26	Spoligotype	9	unchanged	Spoligotype
+gDST_summary.tsv	Amp	27	DR_Type	10	values	DR_Type
+gDST_summary.tsv	Amp	28	Note	11	new	
+gDST_summary.tsv	Amp	29	Total_reads_raw	12	unchanged	Total_reads_raw
+gDST_summary.tsv	Amp	30	Total_bases_raw	13	format	Total_bases_raw
+gDST_summary.tsv	Amp	31	Q30_reads_rate_raw	14	unchanged	Q30_reads_rate_raw
+gDST_summary.tsv	Amp	32	Q30_bases_rate_raw	15	new	
+gDST_summary.tsv	Amp	33	Total_reads_filtered	16	unchanged	Total_reads_filtered
+gDST_summary.tsv	Amp	34	Total_bases_filtered	17	format	Total_bases_filtered
+gDST_summary.tsv	Amp	35	Q30_reads_rate_filtered	18	unchanged	Q30_reads_rate_filtered
+gDST_summary.tsv	Amp	36	Q30_bases_rate_filtered	19	new	
+gDST_summary.tsv	Amp	37	Coverage_depth	20	unchanged	Coverage_depth
+gDST_summary.tsv	Amp	38	1X_coverage_rate	21	unchanged	1X_coverage_rate
+gDST_summary.tsv	Amp	39	50X_coverage_rate	22	unchanged	50X_coverage_rate
+gDST_summary.tsv	Amp	40	100X_coverage_rate	23	unchanged	100X_coverage_rate
+gDST_summary.tsv	Amp	41	Mapped_reads	24	unchanged	Mapped_reads
+gDST_summary.tsv	Amp	42	Mapped_rate	25	unchanged	Mapped_rate
+gDST_summary.tsv	Amp	43	On_Target_Rate	26	unchanged	On_Target_Rate
+gDST_summary.tsv	Amp	44	Mapping_quality	27	unchanged	Mapping_quality
+gDST_summary.tsv	Amp	45	Duplicated_reads	34	fix	Duplicated_reads
+gDST_summary.tsv	Amp	46	Duplication_rate	35	fix	Duplication_rate
+gDST_summary.tsv	Amp	47	Read_length	28	unchanged	Read_length
+gDST_summary.tsv	Amp	48	Insert_size	29	unchanged	Insert_size
+gDST_summary.tsv	Amp	49	Base_quality	30	unchanged	Base_quality
+gDST_summary.tsv	Amp	50	SpikeIn_1_Depth	31	unchanged	SpikeIn_1_Depth
+gDST_summary.tsv	Amp	51	SpikeIn_2_Depth	32	unchanged	SpikeIn_2_Depth
+gDST_summary.tsv	Amp	52	SpikeIn_3_Depth	33	unchanged	SpikeIn_3_Depth
+gDST_summary.tsv	Amp	53	QC_Status	36	renamed	WGS_QC
+gDST_summary.tsv	Amp	54	Target_median_depth	r6.4	new	
+gDST_summary.tsv	Amp	55	Target_20X_rate	r6.4	new	
+gDST_summary.tsv	Amp	56	Amplicon_pass_rate	r6.14	new	
+gDST_summary.tsv	Amp	57	Interpretation_mode	37	new	
+gDST_summary.tsv	Amp	58	RAV_count	38	semantics	RAV_count
+gDST_summary.tsv	Amp	59	Other_variant_count	39	semantics	Other_variant_count
+gDST_summary.tsv	Amp	60	Large_deletion	40	unchanged	Large_deletion
+gDST_summary.tsv	Amp	61	RIF_Mutation	41	format	
+gDST_summary.tsv	Amp	62	INH_Mutation	41	format	
+gDST_summary.tsv	Amp	63	EMB_Mutation	41	format	
+gDST_summary.tsv	Amp	64	PZA_Mutation	41	format	
+gDST_summary.tsv	Amp	65	LFX_Mutation	41	format	
+gDST_summary.tsv	Amp	66	MFX_Mutation	41	format	
+gDST_summary.tsv	Amp	67	BDQ_Mutation	41	format	
+gDST_summary.tsv	Amp	68	LZD_Mutation	41	format	
+gDST_summary.tsv	Amp	69	CFZ_Mutation	41	format	
+gDST_summary.tsv	Amp	70	CYC_Mutation	41	format	
+gDST_summary.tsv	Amp	71	DLM_Mutation	41	format	
+gDST_summary.tsv	Amp	72	AMK_Mutation	41	format	
+gDST_summary.tsv	Amp	73	STM_Mutation	41	format	
+gDST_summary.tsv	Amp	74	ETO_Mutation	41	format	
+gDST_summary.tsv	Amp	75	PAS_Mutation	41	format	
+gDST_summary.tsv	Amp	76	PMD_Mutation	41	format	
+gDST_summary.tsv	Amp	77	RPT_Mutation	41	format	
+gDST_summary.tsv	Amp	78	PTO_Mutation	41	format	
+gDST_summary.tsv	Amp	79	TRD_Mutation	41	format	
+gDST_summary.tsv	Amp	80	KAN_Mutation	41	format	
+gDST_summary.tsv	Amp	81	CAP_Mutation	41	format	
+gDST_summary.tsv	Amp	82	RIF_gDST	42	values	
+gDST_summary.tsv	Amp	83	INH_gDST	42	values	
+gDST_summary.tsv	Amp	84	EMB_gDST	42	values	
+gDST_summary.tsv	Amp	85	PZA_gDST	42	values	
+gDST_summary.tsv	Amp	86	LFX_gDST	42	values	
+gDST_summary.tsv	Amp	87	MFX_gDST	42	values	
+gDST_summary.tsv	Amp	88	BDQ_gDST	42	values	
+gDST_summary.tsv	Amp	89	LZD_gDST	42	values	
+gDST_summary.tsv	Amp	90	CFZ_gDST	42	values	
+gDST_summary.tsv	Amp	91	CYC_gDST	42	values	
+gDST_summary.tsv	Amp	92	DLM_gDST	42	values	
+gDST_summary.tsv	Amp	93	AMK_gDST	42	values	
+gDST_summary.tsv	Amp	94	STM_gDST	42	values	
+gDST_summary.tsv	Amp	95	ETO_gDST	42	values	
+gDST_summary.tsv	Amp	96	PAS_gDST	42	values	
+gDST_summary.tsv	Amp	97	PMD_gDST	42	values	
+gDST_summary.tsv	Amp	98	RPT_gDST	42	values	
+gDST_summary.tsv	Amp	99	PTO_gDST	42	values	
+gDST_summary.tsv	Amp	100	TRD_gDST	42	values	
+gDST_summary.tsv	Amp	101	KAN_gDST	42	values	
+gDST_summary.tsv	Amp	102	CAP_gDST	42	values	
+variants.tsv	Amp	1	Sample	52	unchanged	Sample
+variants.tsv	Amp	2	Position	53	format	Position
+variants.tsv	Amp	3	REF	54	format	REF
+variants.tsv	Amp	4	ALT	55	format	ALT
+variants.tsv	Amp	5	Depth	56	unchanged	Depth
+variants.tsv	Amp	6	VAF	57	unchanged	VAF
+variants.tsv	Amp	7	Variant	58	new	
+variants.tsv	Amp	8	Other_names	59	new	
+variants.tsv	Amp	9	Variant_type	60	semantics	Variant_type
+variants.tsv	Amp	10	Gene	61	semantics	Gene
+variants.tsv	Amp	11	Gene_ID	62	semantics	Gene_ID
+variants.tsv	Amp	12	NC_Change	63	semantics	NC_Change
+variants.tsv	Amp	13	AA_change	64	semantics	AA_change
+variants.tsv	Amp	14	RAV	65	semantics	RAV
+variants.tsv	Amp	15	Drug	66	semantics	Drug
+variants.tsv	Amp	16	WHO_group	67	semantics	WHO_group
+variants.tsv	Amp	17	Evidence_level	68	new	
+variants.tsv	Amp	18	Resistance_level	69	new	
+variants.tsv	Amp	19	Overlap_level	70	values	Overlap_level
+variants.tsv	Amp	20	Note	71	semantics	Note
+variants.tsv	Amp	21	CSQ_check	72	new	
+variants.tsv	Amp	22	Reported	73	new	
+drug_calls.tsv	Amp	1	Sample	45	new	
+drug_calls.tsv	Amp	2	Drug	46	new	
+drug_calls.tsv	Amp	3	gDST	47	new	
+drug_calls.tsv	Amp	4	Evidence_level	48	new	
+drug_calls.tsv	Amp	5	Resistance_level	49	new	
+drug_calls.tsv	Amp	6	Mutation	50	new	
+drug_calls.tsv	Amp	7	Note	51	new	

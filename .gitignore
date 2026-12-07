@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+
+# Local Claude Code and environment settings
+.claude/settings.local.json
+.env
+.env.*
+
+# Run outputs belong outside git
+runtime/
+tmp/
+*.log
+
+# Sequencing and alignment data never enter git
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+
+# NFS temporary files
+.nfs*

@@ -1,0 +1,30 @@
+chrom	start	end	gene	note
+NC_000962.3	6740	6742	gyrB	gyrB_p.Glu501Asp (LFX,MFX); NTM isolates called before / after competitive alignment 1 / 0 (intracellulare:1); note only
+NC_000962.3	7581	7583	gyrA	gyrA_p.Asp94Tyr (LFX,MFX); NTM isolates called before / after competitive alignment 2 / 0 (fortuitum:2); note only
+NC_000962.3	761127	761129	rpoB	rpoB_p.Ser441Ala (RIF); NTM isolates called before / after competitive alignment 1 / 0 (lentiflavum:1); note only
+NC_000962.3	781686	781688	rpsL	rpsL_p.Lys43Arg (STM); type strains 1 (Mycobacterium kansasii); note only
+NC_000962.3	1472362	1472362	rrs	rrs_n.517C>T (STM); type strains 1 (Mycobacterium simulans); note only
+NC_000962.3	1473247	1473247	rrs	rrs_n.1402C>T (AMK,CAP,KAN); NTM isolates called before / after competitive alignment 1 / 0 (abscessus:1); note only
+NC_000962.3	1473329	1473329	rrs	rrs_n.1484G>T (AMK,CAP,KAN); NTM isolates called before / after competitive alignment 5 / 0 (avium;bouchedurhonense;timonense:3;avium;bouchedurhonense;colombiense;senriense;timonense;vulneris:1;lentiflavum:1); note only
+NC_000962.3	1673424	1673424	inhA	inhA_c.-778A>G (ETO,INH); type strains 1 (Mycobacterium riyadhense); NTM isolates called before / after competitive alignment 1 / 0 (attenuatum:1); note only
+NC_000962.3	1674048	1674048	inhA	inhA_c.-154G>A (ETO,INH); type strains 1 (Mycobacterium spongiae); note only
+NC_000962.3	2154651	2154653	katG	katG_p.Asp487Asn (INH); type strains 1 (Mycobacterium lepromatosis); note only
+NC_000962.3	2155629	2155631	katG	katG_p.Trp161Arg (INH); type strains 1 (Mycobacterium simulans); note only
+NC_000962.3	2288711	2288713	pncA	pncA_p.Thr177Pro (PZA); type strains 2 (Mycobacterium gastri;Mycobacterium ostraviense); note only
+NC_000962.3	2288753	2288755	pncA	pncA_p.Val163Ala (PZA); type strains 13 (Mycobacterium arosiense;Mycobacterium avium subsp. avium;Mycobacterium avium subsp. paratuberculosis;Mycobacterium avium subsp. silvaticum;Mycobacterium bouchedurhonense;Mycobacterium gastri;Mycobacterium innocens;Mycobacterium kansasii;Mycobacterium lacus;Mycobacterium mantenii;Mycobacterium ostraviense;Mycobacterium persicum;Mycobacterium timonense); note only
+NC_000962.3	2288816	2288818	pncA	pncA_p.Thr142Ala (PZA); type strains 1 (Mycolicibacterium chitae); note only
+NC_000962.3	2288816	2288818	pncA	pncA_p.Thr142Pro (PZA); type strains 1 (Mycolicibacterium parafortuitum); note only
+NC_000962.3	2288819	2288821	pncA	pncA_p.Gln141Pro (PZA); type strains 1 (Mycolicibacterium hassiacum); note only
+NC_000962.3	2288825	2288827	pncA	pncA_p.Val139Ala (PZA); type strains 1 (Mycolicibacterium chitae); note only
+NC_000962.3	2288825	2288827	pncA	pncA_p.Val139Leu (PZA); type strains 1 (Mycobacterium talmoniae); note only
+NC_000962.3	2288828	2288830	pncA	pncA_p.Cys138Arg (PZA); type strains 1 (Mycobacterium talmoniae); note only
+NC_000962.3	2288900	2288902	pncA	pncA_p.Thr114Pro (PZA); type strains 1 (Mycolicibacterium confluentis); note only
+NC_000962.3	2288996	2288998	pncA	pncA_p.His82Arg (PZA); type strains 17 (Mycobacterium ahvazicum;Mycobacterium alsense;Mycobacterium europaeum;Mycobacterium florentinum;Mycobacterium hainanense;Mycobacterium intracellulare;Mycobacterium intracellulare subsp. chimaera;Mycobacterium intracellulare subsp. yongonense;Mycobacterium nebraskense;Mycobacterium paraffinicum;Mycobacterium paraintracellulare;Mycobacterium parascrofulaceum;Mycobacterium paraseoulense;Mycobacterium scrofulaceum;Mycobacterium seoulense;Mycobacterium sherrisii;Mycobacterium simiae); note only
+NC_000962.3	2289089	2289091	pncA	pncA_p.His51Arg (PZA); type strains 1 (Mycobacterium stomatepiae); note only
+NC_000962.3	2289098	2289100	pncA	pncA_p.Lys48Glu (PZA); type strains 5 (Mycobacterium heidelbergense;Mycobacterium innocens;Mycobacterium kansasii;Mycobacterium persicum;Mycobacterium pseudokansasii); note only
+NC_000962.3	2289149	2289151	pncA	pncA_p.Ile31Thr (PZA); type strains 2 (Mycobacterium kyogaense;Mycolicibacterium obuense); note only
+NC_000962.3	3641503	3641505	fbiA	fbiA_p.Arg321Ser (DLM,PMD); type strains 1 (Mycobacterium montefiorense); note only
+NC_000962.3	4247429	4247431	embB	embB_p.Met306Ile (EMB); type strains 3 (Mycobacteroides chelonae;[Mycobacterium] chelonae subsp. bovistauri;[Mycobacterium] chelonae subsp. chelonae); note only
+NC_000962.3	4247429	4247431	embB	embB_p.Met306Val (EMB); NTM isolates called before / after competitive alignment 1 / 0 (intracellulare:1); note only
+NC_000962.3	4247573	4247575	embB	embB_p.Asp354Ala (EMB); NTM isolates called before / after competitive alignment 1 / 0 (intracellulare;paraintracellulare:1); note only
+NC_000962.3	4407951	4407953	gid	gid_p.Pro84Leu (STM); type strains 1 (Mycolicibacterium duvalii); note only

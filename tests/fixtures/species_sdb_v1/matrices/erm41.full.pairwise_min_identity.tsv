@@ -1,0 +1,4 @@
+species_a	species_b	min_identity	max_identity	aligned_length	n_allele_pairs
+Mycobacterium abscessus subsp. abscessus	Mycobacterium abscessus subsp. bolletii	100.000	100.000	522	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium abscessus subsp. massiliense	98.750	98.750	160	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium abscessus subsp. massiliense	98.750	98.750	160	2

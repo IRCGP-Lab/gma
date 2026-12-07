@@ -1,0 +1,68 @@
+# Assay profile: Amp (DECISIONS §74, §78 draft).
+#
+# [defaults] are the assay-level values of engine parameters (lowest
+# precedence layer). Values equal the v1 gmaamp behaviour:
+#   species.*  v1 Kraken2/Bracken database and bracken -t; MTBC gate cutoff
+#              (v1 MTBC_CUTOFF=0.1); the gate counts the pinned taxid list of
+#              the database (subtree of taxid 77643; DECISIONS §79)
+#   qc.*       v1 summary script judge_wgs_qc (QC criteria stay v1 until validated; §75);
+#              qc.mixed_min_mtbc_fraction = 0.90, provisional for both panels (DECISIONS §83:
+#              surrogate inputs simulate no contamination, so T cannot be set from their
+#              distribution; research flag only, not used for calls or metrics)
+#   lineage.*  abstention minimums (DECISIONS §83; §84): smallest markers used (v1 record,
+#              development record lineage_threshold_v1/THRESHOLD_RECORD.md, 2edf4a43...) and
+#              smallest main score gap among the development single-isolate MTBC samples, recorded
+#              before use in development record lineage_threshold_v2/THRESHOLD_RECORD.md (d88c055c...;
+#              exact value EXACT_MINIMUMS.tsv), and smallest branch score gap (Sub_lineage lowering,
+#              §84) recorded before use in development record lineage_threshold_v3/THRESHOLD_RECORD.md
+#              (62dab433...; exact value EXACT_MINIMUMS.tsv)
+#   low_depth.* the v1 bcftools mpileup -d/-L of the launcher (depth definition); the
+#              depth threshold is gma_rdb interpretation_params low_depth_min_dp_<assay>
+
+[assay]
+name = "Amp"
+command = "gmaamp"
+v1_launcher = "gmaamp"
+
+[defaults]
+"species.kraken2_db" = "species_v1"
+"species.bracken_threshold" = 0
+"species.mtbc_gate_min_fraction" = 0.1
+"qc.min_q30_reads_rate_filtered" = 80.0
+"qc.min_coverage_depth" = 30.0
+"qc.min_species_fraction" = 50.0
+"qc.mixed_min_mtbc_fraction" = 0.9
+"lineage.min_markers_used" = 161
+"lineage.min_main_score_gap" = 1.754386
+"lineage.min_branch_score_gap" = 1.169591
+"low_depth.mpileup_max_depth" = 100000
+# v1 calling block thresholds of run (v2.0.1, §92 D4; v1 launcher: QUAL <= q, DP <= d1, final DP <= d, final alt fraction f)
+"upstream.call_qual_cutoff" = 30
+"upstream.call_dp_cutoff" = 50
+"upstream.call_final_dp_cutoff" = 50
+"upstream.call_final_min_alt_fraction" = 0.03
+"low_depth.primer_bed" = "design:amp_primers"  # F13 on primer-trimmed depth (§84(draft))
+# v2.1 values (PI 11-30, registration approval; registration document 4 and 5.1). E1: negative p99 x 2 (AP
+# blanks included, post hoc). H1 off; species criteria empty; species not in the database off.
+"species.mtbc_gate_min_reads" = 24.24
+# v2.2 release default (registration draft 5 section 4 approved value; PI 12-03 night decision 19; the v2.1
+# behaviour for the keys-off check is tests/configs/keys_off_v2_1_amp.toml). 3.5: SNVs near an amplicon
+# dropout that look like junction artefacts are left out of the calls
+"amp.junction_artefact_action" = "exclude"
+# 3.6 (PI 12-04 morning 2): missing v1 filtered reads are made again from the raw reads of the sheet columns
+# fastq_r1 / fastq_r2 (refilter); bam stays optional (samples with a v1 BAM only, checked before the start)
+"upstream.filtered_fastq_fallback" = "refilter"
+
+# Defaults that are provisional for this assay: the development data are surrogate inputs
+# without simulated contamination; T is set again from real data (DECISIONS §81, §83).
+[provisional]
+parameters = ["qc.mixed_min_mtbc_fraction"]
+
+# Tools that preflight checks (versions: gma_core resources/pins.toml).
+[commands.interpret]
+# species stages (§89): minimap2, blastn (locus judgement)
+tools = ["samtools", "bcftools", "tabix", "bgzip", "snpEff", "minimap2", "blastn"]
+
+[commands.run]
+tools = ["bwa", "samtools", "bcftools", "tabix", "bgzip", "snpEff", "kraken2", "bracken",
+         "cutadapt", "fastqc", "bedtools", "seqkit"]

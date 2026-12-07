@@ -1,0 +1,8 @@
+# source: GMA_Codex 7f02d9c00e8db04a6851ff7ee25500f499e09b97:v2db/handoff/handoff_v2db_20261119/v1_to_v2_output_map_r5.tsv; English rendering of r5 plus the r6 changes
+# r6.1: schemas/output_map_r6.tsv (sha256 3cbe86beae8576f9a69761a3e19f0b4e8b6294f358dda6285a03cfdb8eea8bdf) plus the r6.1 changes (§83)
+# r6.2: schemas/output_map_r6_1.tsv (sha256 8a77861ae48c39546f406690b85b1e794eabed48ceeb7a3b37c0bb6ab4ffc963) plus the r6.2 changes (§84(draft))
+# r6.3: schemas/output_map_r6_2.tsv (sha256 5ec5784f1df92bb0b1d2678492faaafba1f33e5309ac36e13e7eef72ccf08bf5) plus the r6.3 changes (§84)
+# r6.4: schemas/output_map_r6_3.tsv (sha256 8874434f79b8d77dd9b6fd964be90f90601db5167a1a667e9a216720f19361a8) plus the r6.4 changes (§85)
+# r6.5: schemas/output_map_r6_4.tsv (sha256 e788b385616a7c55f64556dec243c85ad280718f4d7d5cc8925fd88087301d14) plus the r6.5 changes (§88(draft))
+change	rows	description	basis
+R6.5-1	Note (WHO depth QC)	WHO depth QC note wording: comma inside the parentheses (no '; ', the Note separator)	§88(draft)

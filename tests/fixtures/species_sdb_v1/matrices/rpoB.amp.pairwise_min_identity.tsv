@@ -1,0 +1,46 @@
+species_a	species_b	min_identity	max_identity	aligned_length	n_allele_pairs
+Mycobacterium abscessus subsp. abscessus	Mycobacterium abscessus subsp. bolletii	97.706	97.706	3269	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium abscessus subsp. massiliense	97.950	97.950	3269	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium avium subsp. avium	88.393	88.421	3204	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium fortuitum subsp. fortuitum	89.070	89.070	3257	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium intracellulare	87.811	87.815	3217	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium intracellulare subsp. chimaera	87.469	87.469	3232	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium kansasii	86.457	86.484	3211	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium persicum	85.745	85.772	3226	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium tuberculosis	85.061	85.061	3193	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium abscessus subsp. massiliense	98.379	98.379	3269	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium avium subsp. avium	88.276	88.303	3206	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium fortuitum subsp. fortuitum	88.640	88.640	3257	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium intracellulare	87.908	87.912	3218	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium intracellulare subsp. chimaera	87.411	87.411	3233	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium kansasii	86.146	86.173	3211	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium persicum	85.280	85.307	3226	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium tuberculosis	84.989	84.989	3191	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium avium subsp. avium	88.483	88.511	3203	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium fortuitum subsp. fortuitum	89.070	89.070	3257	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium intracellulare	88.094	88.098	3218	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium intracellulare subsp. chimaera	87.628	87.628	3233	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium kansasii	86.364	86.391	3211	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium persicum	85.559	85.586	3226	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium tuberculosis	85.240	85.240	3191	2
+Mycobacterium avium subsp. avium	Mycobacterium fortuitum subsp. fortuitum	90.156	90.184	3209	2
+Mycobacterium avium subsp. avium	Mycobacterium intracellulare	94.838	94.838	3274	2
+Mycobacterium avium subsp. avium	Mycobacterium intracellulare subsp. chimaera	94.377	94.406	3289	2
+Mycobacterium avium subsp. avium	Mycobacterium kansasii	90.690	90.690	3276	2
+Mycobacterium avium subsp. avium	Mycobacterium persicum	89.973	89.973	3291	2
+Mycobacterium avium subsp. avium	Mycobacterium tuberculosis	88.965	88.965	3217	2
+Mycobacterium fortuitum subsp. fortuitum	Mycobacterium intracellulare	89.894	89.897	3217	2
+Mycobacterium fortuitum subsp. fortuitum	Mycobacterium intracellulare subsp. chimaera	89.356	89.356	3232	2
+Mycobacterium fortuitum subsp. fortuitum	Mycobacterium kansasii	87.341	87.368	3214	2
+Mycobacterium fortuitum subsp. fortuitum	Mycobacterium persicum	86.533	86.559	3229	2
+Mycobacterium fortuitum subsp. fortuitum	Mycobacterium tuberculosis	86.546	86.546	3211	2
+Mycobacterium intracellulare	Mycobacterium intracellulare subsp. chimaera	98.997	98.997	3290	2
+Mycobacterium intracellulare	Mycobacterium kansasii	90.327	90.327	3277	2
+Mycobacterium intracellulare	Mycobacterium persicum	89.702	89.702	3292	2
+Mycobacterium intracellulare	Mycobacterium tuberculosis	88.627	88.627	3227	2
+Mycobacterium intracellulare subsp. chimaera	Mycobacterium kansasii	89.827	89.854	3292	2
+Mycobacterium intracellulare subsp. chimaera	Mycobacterium persicum	90.039	90.067	3292	2
+Mycobacterium intracellulare subsp. chimaera	Mycobacterium tuberculosis	88.221	88.221	3243	2
+Mycobacterium kansasii	Mycobacterium persicum	95.742	95.742	3288	2
+Mycobacterium kansasii	Mycobacterium tuberculosis	88.571	88.571	3281	2
+Mycobacterium persicum	Mycobacterium tuberculosis	87.197	87.197	3296	2

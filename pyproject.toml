@@ -1,0 +1,26 @@
+# Repository-wide tool settings (pytest, ruff). The installable packages are
+# under packages/ (gma-core, gmawgs, gmahyb, gmaamp), each with its own
+# pyproject.toml.
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers -p no:cacheprovider"
+markers = [
+    "integration: runs external tools on synthetic reads (H37Rv region)",
+    "regression: uses development-set v1 outputs outside the repository (GMA_V2_REGRESSION_ROOT)",
+    "resources: needs the pinned DB bundles (GMA_V2_RESOURCES)",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = [".claude"]
+src = ["packages/gma_core/src", "packages/gmawgs/src", "packages/gmahyb/src", "packages/gmaamp/src"]
+
+[tool.ruff.lint]
+# E/W pycodestyle, F pyflakes, I isort, B bugbear, UP pyupgrade,
+# BLE blind except, S602/S604/S605 shell=True and os.system (TASK A-3: no shell=True).
+select = ["E", "F", "W", "I", "B", "UP", "BLE", "S602", "S604", "S605"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["B011"]

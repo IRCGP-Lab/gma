@@ -1,0 +1,355 @@
+# Engine pins (DECISIONS §75, §78 draft; gma_rdb rc3 from step 5, §81-§83).
+#
+# Resource bundles: the engine accepts a bundle only when its MANIFEST.sha256
+# file has exactly this SHA-256 and every file listed in it matches.
+# Bundles are extracted with `git archive` from the GMA database repository and kept read-only in
+# <resources root>/<directory>/ (--resources or GMA_V2_RESOURCES).
+#
+# Tools: version strings that each tool reports on PATH (gma_v2_dev environment,
+# env/TOOL_VERSIONS.tsv). Conda package bracken 3.1 reports "Bracken v3.0.1"
+# (same in the v1 runtime).
+
+schema = "gma.pins.v1"
+
+# gma_rdb 2.0.0-rc5 (PI decision 2026-11-25, sync 3, item 1): rc4 plus a left-normalised genomic key in 15 WHO v3
+# rows matched before by the aa key only (match/alternate_keys.tsv; grades and rules unchanged). rc4 (§96 B):
+# rc3 plus assay/ (7 assay BEDs byte-equal to the design / upstream pins the engine reads).
+[bundles.gma_rdb]
+version = "2.0.0-rc5"
+directory = "gma_rdb_2.0.0-rc5"
+manifest_file = "MANIFEST.sha256"
+manifest_sha256 = "cd21bed3cf5fcf5b25bea59b4dba14031de06972f4ebdd6e3fabe03ffceca38b"
+manifest_entries = 65
+source_repository = "GMA database repository"
+source_commit = "45249feb4b159cca3869adbe57486c55add53c1a"
+source_path = "v2db/release/gma_rdb_2.0.0-rc5"
+
+[bundles.gma_ldb]
+version = "2.0.0-rc2"
+directory = "gma_ldb_2.0.0-rc2"
+manifest_file = "MANIFEST.sha256"
+manifest_sha256 = "b443df9b11f2e6a4d6f852afd30396a453f1ad6033e1b6f77edb296ea69bc631"
+manifest_entries = 12
+source_repository = "GMA database repository"
+source_commit = "b0c649658897a890b40f1880d3649c199cb30245"
+source_path = "v2db/release/gma_ldb_2.0.0-rc2"
+
+[tools]
+bwa = "0.7.19"
+samtools = "1.23"
+bcftools = "1.23"
+tabix = "1.23"
+bgzip = "1.23"
+snpEff = "5.2"
+kraken2 = "2.17.1"
+bracken = "3.0.1"
+cutadapt = "5.2"
+fastqc = "0.12.1"
+bedtools = "2.31.1"
+seqkit = "2.12.0"
+# species module (DECISIONS §89; installed in step 10, env/TOOL_VERSIONS.tsv)
+minimap2 = "2.31-r1302"
+blastn = "2.17.0"
+skesa = "2.5.1"
+skani = "0.4.0"
+
+# MTBC taxid lists (DECISIONS §79): subtree of NCBI taxid 77643 of each Kraken2
+# database, built from the database file taxo.k2d only
+# (scripts/build_mtbc_taxids.py; cross-checked with kraken2-inspect
+# --report-zero-counts). Kept read-only in <resources root>/taxonomy/<database>/
+# with PROVENANCE.tsv. Database file hashes: the resource identity records of the v1
+# runtime databases (re-hashed when the list was built).
+
+[taxonomy.K2_DB_standard_251015]
+file = "taxonomy/K2_DB_standard_251015/mtbc_taxids.tsv"
+sha256 = "db0c2abad732f9f9556343fbd50e0d0d8f21f0be22b6ac0db709b7be89c2166f"
+entries = 171
+root_taxid = 77643
+assays = ["WGS"]
+runtime_db_path = "K2_DB_standard_251015 (v1 runtime database folder of the laboratory server)"
+taxo_k2d_sha256 = "4d6c1c3a496cb0d7718aa00e26b3d1c5ae0c19e21722f8531d0a871a230eb29e"
+opts_k2d_sha256 = "bb47baa2de2363e813d2263081d9174e6dc9f38242625ab2a43259f4a68872b0"
+hash_k2d_sha256 = "f991794f550d4514c2a5613cfe3160966d6fb3f508116a1c4df12f8eb0384f4f"
+identity_record = "resource identity record WGS_K2_DB_STANDARD_251015_IDENTITY_v1.tsv"
+builder = "scripts/build_mtbc_taxids.py"
+
+[taxonomy.species_v1]
+file = "taxonomy/species_v1/mtbc_taxids.tsv"
+sha256 = "04d9debf2abea4a5db80eb6a9a29e2458b99844f3860f797b36265349f5feb81"
+entries = 2
+root_taxid = 77643
+assays = ["Hyb", "Amp"]
+runtime_db_path = "MycoAnalyzer_DB_261116/Mycobacterium_20240207_DB/species_v1 (v1 runtime resources)"
+taxo_k2d_sha256 = "4ae52663f35a400e0378388ddc042a41544f863f50ac6e62fcb493360d950d49"
+opts_k2d_sha256 = "04be77bc4154f8278120c27a9bf9bb71982ce0043f0ad2b3125a980efe7bf59a"
+hash_k2d_sha256 = "c972fd2fbb2f7b2aa8b002fd051d5c9023e29e0442cb664f19f5f1a4032e43df"
+identity_record = "resource identity record MYCOANALYZER_DB_EXTRACTED_MANIFEST_v1.tsv"
+builder = "scripts/build_mtbc_taxids.py"
+
+# Reference sequence (F13 depth; DECISIONS §79): the v1 REFER of the three v1
+# launchers (identical file in the wgs, hyb and amp v1 prefixes), copied
+# read-only to <resources root>/reference/NC_000962.3/.
+
+[references."NC_000962.3"]
+file = "reference/NC_000962.3/NC_000962.3.fasta"
+sha256 = "5cbe4bc89b04863e7479d9311d1b08df41a3dd735f57bee1847107336e3baeda"
+fai_file = "reference/NC_000962.3/NC_000962.3.fasta.fai"
+fai_sha256 = "57d89260faddadaaaf0c04304d03c3e8281e253391d6fe73eca0a558946b2cf3"
+length = 4411532
+source = "v1 runtime share/GMA/MTB_H37Rv/NC_000962.3.fasta (the same file in the wgs, hyb and amp prefixes)"
+
+# Kraken2/Bracken databases of v2 (DECISIONS §82): copies of the v1 runtime databases in
+# <resources root>/kraken2/<database>/ (read-only; checked against the §41 identity
+# records on 2026-11-21). The v1 originals and the §73 preserved
+# copies serve v1 only. Every file of the folder is listed; the engine checks the
+# listed set, sizes and SHA-256 (files above verify_hash_limit_bytes are size-checked
+# at run time and hashed by `preflight --full-hash`). Same database names as
+# [taxonomy.*] and the parameter species.kraken2_db.
+
+[kraken2_db.K2_DB_standard_251015]
+directory = "kraken2/K2_DB_standard_251015"
+files = [
+  {name = "database100mers.kmer_distrib", sha256 = "f489b2efe2228f272cfd4993183c12849a7c265c0352043f060ffd359524872b", size = 5044445},
+  {name = "database150mers.kmer_distrib", sha256 = "1a783d58e3a7527cf51f6f41f82de3df07bb8299b410d6fec3ffbe47d2116019", size = 4569086},
+  {name = "database200mers.kmer_distrib", sha256 = "8549e5f1c7b326725f6b517dade34958cf719d8c5a113332af68623d9ee35583", size = 4158799},
+  {name = "database250mers.kmer_distrib", sha256 = "830ffa8696859ba924ba284db0a7332fc29237d4736164295b9163d6352d0213", size = 3855628},
+  {name = "database300mers.kmer_distrib", sha256 = "7908ef947a5672799f9bf318591a04dd33ea553715008f8ef56fd2948f4d3867", size = 3544333},
+  {name = "database50mers.kmer_distrib", sha256 = "9985f34d42e5d4fe569fdb737e45bdf529670d85e4f8609f992d02d8c4cb36be", size = 5784366},
+  {name = "database75mers.kmer_distrib", sha256 = "301231c9cef265ee5a3e81e0c14889d6e9be5859a56f7926cb04258e7bcea02b", size = 5381260},
+  {name = "hash.k2d", sha256 = "f991794f550d4514c2a5613cfe3160966d6fb3f508116a1c4df12f8eb0384f4f", size = 100957821836},
+  {name = "inspect.txt", sha256 = "f911d8deccb9252b17247a7d6fe28fdd8402e6f401d4271738fb58c40211bcf9", size = 4036874},
+  {name = "ktaxonomy.tsv", sha256 = "64b52b948324dcc28d42adccb22adb05bdb28099a26b25d1d2bf792c6a226b01", size = 3012367},
+  {name = "library_report.tsv", sha256 = "17a2410e464699a87f1444e3d6b7b85f8d6e6d318866f8d0eedd76eaa246d66a", size = 54555308},
+  {name = "names.dmp", sha256 = "9892674da98b55998e495d65e5d54bee26ca717494d7b00869820fdf58acd9cc", size = 272380512},
+  {name = "nodes.dmp", sha256 = "43820142c82dd67239895a3da5b4fb8a69ce872352574c9fe59bc0b28e7899f2", size = 204877139},
+  {name = "opts.k2d", sha256 = "bb47baa2de2363e813d2263081d9174e6dc9f38242625ab2a43259f4a68872b0", size = 64},
+  {name = "seqid2taxid.map", sha256 = "10fd4e2086b7934b5aa05ce280b00ed2ab0aa47e47cdef6eb058f8fbb6478190", size = 8882992},
+  {name = "taxo.k2d", sha256 = "4d6c1c3a496cb0d7718aa00e26b3d1c5ae0c19e21722f8531d0a871a230eb29e", size = 4624349},
+  {name = "unmapped_accessions.txt", sha256 = "f64fe59e79121d84e99719e0f878d4fbc6c525b0e5d8b3f63612ea024eb345bb", size = 1431},
+]
+
+[kraken2_db.species_v1]
+directory = "kraken2/species_v1"
+files = [
+  {name = "database100mers.kmer_distrib", sha256 = "e7b3e16d0f4eefd002e05a38eda89b1b5606adac011b7951020092db85077e11", size = 11678},
+  {name = "database100mers.kraken", sha256 = "2d38f423b4fd132a063651124f89665e82d25b2c7f161b51c697c4692265965c", size = 74515},
+  {name = "database110mers.kmer_distrib", sha256 = "2fcdd4b86f0adb75d79c9238431d2dafeee907fa360fa556699f63e970624d94", size = 11251},
+  {name = "database110mers.kraken", sha256 = "b74a86fc18b25e21675722bc997040bf73f2249981bd6a83013ff947ae54c165", size = 71575},
+  {name = "database120mers.kmer_distrib", sha256 = "cdb20a2897504b82a777fac99cb4d5962caecdfc5a717dd86da4f2cc38f56142", size = 10725},
+  {name = "database120mers.kraken", sha256 = "b95c57c21fa0e0c75924faad3e20cf096609f4be14b68575949d8bf5ef346858", size = 70057},
+  {name = "database130mers.kmer_distrib", sha256 = "4903484ae3ce8044d2e10e6a5fd7314f136c274b13edda6bfa67b458305f2827", size = 10186},
+  {name = "database130mers.kraken", sha256 = "451b6a4168975987c261e349c1d4d75ce877451fefe0bb48a6c490d79a756a2e", size = 66827},
+  {name = "database140mers.kmer_distrib", sha256 = "972213e69e90da5c911eebe217e961629acd35481570e4e8e16f4d59241aa31a", size = 9618},
+  {name = "database140mers.kraken", sha256 = "aef11837b7d07f40ca29c24d81eae82805ae0b092f6a11d074ff18f7ed0b17ca", size = 65345},
+  {name = "database150mers.kmer_distrib", sha256 = "d47bb11095dfff7b27ecf88ca2e1520f4979c8008ab7e6bba8387466bf37b3f3", size = 9518},
+  {name = "database150mers.kraken", sha256 = "a15faaeed737a6b5ec069e4b1ae42ea3a9754bf8a36d0e471d3c9b1c82f7f64c", size = 65278},
+  {name = "database.kraken", sha256 = "c86e79673942fffaf6a335a4bd6c02e575d0a4a89a17d92a946722e7c96554db", size = 273692},
+  {name = "hash.k2d", sha256 = "c972fd2fbb2f7b2aa8b002fd051d5c9023e29e0442cb664f19f5f1a4032e43df", size = 156556},
+  {name = "opts.k2d", sha256 = "04be77bc4154f8278120c27a9bf9bb71982ce0043f0ad2b3125a980efe7bf59a", size = 64},
+  {name = "taxo.k2d", sha256 = "4ae52663f35a400e0378388ddc042a41544f863f50ac6e62fcb493360d950d49", size = 17024},
+]
+
+# Assay pack (2.2.1): the Hyb and Amp files that are not in the public release and are
+# given on request (GitHub Issues, template "Assay pack request"): the Hyb and Amp design files below
+# (package = "assay_pack": a file of the pack folder) and the spike-in and v1 Amp QC files of [upstream.*]
+# (paths in the pack folder). Checked as a bundle (MANIFEST.sha256 with this SHA-256, every listed file, no
+# other file) before any Hyb or Amp analysis; without the pack Hyb and Amp stop with exit code 10. WGS does not
+# read it. Pack 1.0.0: the twelve files byte-equal to the 2.2.0 files (gmahyb / gmaamp package resources/ and
+# <resources root>/upstream/), with VERSION, README.txt, TERMS.txt and PROVENANCE.tsv.
+[assay_pack]
+version = "1.0.0"
+directory = "gma_assay_pack_1.0.0"
+manifest_file = "MANIFEST.sha256"
+manifest_sha256 = "eda6598d4438995be7dc3a9db51e9e12153e48646cd31d1cf13fb183761a55ff"
+manifest_entries = 16
+assays = ["Hyb", "Amp"]
+source = "the 2.2.0 gmahyb / gmaamp package files and the v1 share/GMA copies of <resources root>/upstream/"
+
+# Assay design files (DECISIONS §83; in the assay pack from 2.2.1): Amp primer binding
+# sites (988) and amplicon inserts (494) in H37Rv coordinates, from the Amp primer
+# catalogue overlap study (amp_primer_catalogue_overlap_v1).
+# No primer sequences. Used by the Amp primer clipping comparison and, when set, by
+# low_depth.primer_bed; whether v2 Amp clips primers is a PI decision (§83).
+
+[design.amp_primers]
+package = "assay_pack"
+file = "design/amp_primers.bed"
+sha256 = "7b7f116ee0c2aa3bc50104b7edbb65783261730a22f81a5ca63d55224191292b"
+lines = 988
+source = "Amp primer catalogue overlap study (amp_primer_catalogue_overlap_v1): amp_primers.bed"
+
+[design.amp_inserts]
+package = "assay_pack"
+file = "design/amp_inserts.bed"
+sha256 = "deaed850db5ba350646f6d5a92a8df2501b31f1dff99724ae582265f09ff87df"
+lines = 494
+source = "Amp primer catalogue overlap study (amp_primer_catalogue_overlap_v1): amp_inserts.bed"
+
+# v1 calling block files (DECISIONS §85, option D recall; Hyb target-based depth metric): copies of
+# the v1 runtime share/GMA files, listed with these SHA-256 in the v1 baseline source lists
+# gmawgs-v1.1.7.sha256, gmahyb-v1.0.0.sha256 and gmaamp-v1.0.3.sha256
+# (WHODR_v2.bed, identical in the three launchers; MycoChase_Hyb_v2.bed, gmahyb).
+
+[design.whodr_v2]
+package = "gma_core.resources"
+file = "design/whodr_v2.bed"
+sha256 = "6a9a05d1791ab3200d3ee705a9874ff2a9012fa00c4162459bee9edad126055f"
+lines = 55079
+source = "v1 runtime share/GMA/WHODR_v2.bed (gmawgs v1.1.7, gmahyb v1.0.0, gmaamp v1.0.3)"
+
+[design.hyb_capture]
+package = "assay_pack"
+file = "design/hyb_capture.bed"
+sha256 = "d2d5b5b1f9d7ca9bb0b1719430dc2fd784d28eae152543b2a20beaae51d1110d"
+lines = 185
+source = "v1 runtime share/GMA/MycoChase_Hyb_v2.bed (gmahyb v1.0.0)"
+
+# v2.1 H1 (PI 11-30, registration approval): the combined NTM-homologous position list of the in-house
+# evaluation (29 variants: type strains 22, read-based 8, both 1), note only by default
+# (coinfection.homologous_positions_action note)
+[design.ntm_homologous_positions]
+package = "gma_core.resources"
+file = "design/ntm_homologous_positions_v1.tsv"
+sha256 = "69fb8136316376d8d69ca4d86dd0cb329b0ed5d83f6921797bf7e49b52c2a9b8"
+lines = 30
+source = "v2.1 in-house evaluation: combined NTM-homologous position list (type strains and read-based)"
+
+# Lineage-associated deletion intervals (v2.2 registration 3.2 R12, draft 4 approved 2026-12-03: gid candidate 2
+# and six lineage-undetermined repeats; ethA candidate 1 not listed). Read by the judgement stage when
+# large_deletion.lineage_associated_deletions = 'design:lineage_associated_deletions'.
+[design.lineage_associated_deletions]
+package = "gma_core.resources"
+file = "design/lineage_associated_deletions_v1.tsv"
+sha256 = "1a8af447360643313bd677c5e011d91dfc5ceda8f95ca06f7d714a1acd4cff91"
+lines = 14
+source = "v2.2 registration draft 4 3.2 R12 (PI 2026-12-03); intervals of the R12 list"
+
+# Mycobacteriaceae taxid lists (v2.2 registration 3.11): the subtree of NCBI taxid 1762 of each first-round
+# Kraken2 database, from its taxo.k2d (scripts/build_family_taxids.py; the taxo.k2d SHA-256 equals the
+# [taxonomy.<db>] pin). The species stage writes the NTM fraction of the v1 S.braken (rows in this list and
+# not in the MTBC list) to 8_Kraken2/<s>.ntm_fraction.tsv in every mode.
+[design.mycobacteriaceae_K2_DB_standard_251015]
+package = "gma_core.resources"
+file = "design/mycobacteriaceae_taxids_K2_DB_standard_251015.tsv"
+sha256 = "abaf5ea0fbd8b63c9b0592a9bef4f842d957fa966264594be32ffdba7091c82b"
+lines = 431
+source = "K2_DB_standard_251015 taxo.k2d (taxo_k2d_sha256 4d6c1c3a…), subtree of taxid 1762"
+
+[design.mycobacteriaceae_species_v1]
+package = "gma_core.resources"
+file = "design/mycobacteriaceae_taxids_species_v1.tsv"
+sha256 = "863cc58b1ac53834a9158b98c8af73cee9a248f0a4fa10537064fdc6965947f3"
+lines = 195
+source = "species_v1 taxo.k2d (taxo_k2d_sha256 4ae52663…), subtree of taxid 1762"
+
+# gma_sdb (species identification; DECISIONS §87-§89, §91). gma_sdb 2.0.0-rc3 (build gate
+# gma_sdb_rc3_build_v1 PASS 9/9; format SPEC v1.2 v2db/spec/SPEC_gma_sdb_format_v1_2.md: strict 1:1 synonyms, name_type species_level, group table v1.2 with
+# limitation_note). rc1 (dc48c80) is no longer accepted (two canonical names for six synonyms, §91). The git part
+# (git archive of source_path) and the external part copied into <resources root>/<directory>/ (read-only);
+# manifest_sha256 = SHA-256 of MANIFEST.tsv (= MANIFEST.tsv.sha256). rc1 conventions where the SPEC is silent:
+# covered ranges separated by ';', window_name 'full' for loci without a window, no thresholds for erm41,
+# taxon labels species + subspecies ('subsp. X', 'variant X') in matrices and group members.
+# v2.2: gma_sdb 2.0.0-rc4 (commit 3c4d006, build gate gma_sdb_rc4_build_v1 PASS 8/8; V21-04, v2.2
+# registration 3.7): derived from rc3 (MANIFEST 4f918860…), only groups/group_table.tsv and BUILD_INFO.json
+# changed (M. vulneris -> MAC, M. toneyamaense -> MUC); every other file byte-equal to rc3. source_commit: the
+# full commit hash of the rc4 build.
+[species_db.gma_sdb]
+version = "2.0.0-rc4"
+directory = "gma_sdb_2.0.0-rc4"
+manifest_sha256 = "f2d9f8cfef34e82355a0f90c9b297d75788414b4797795415ce523912bd389e3"
+source_repository = "GMA database repository"
+source_commit = "3c4d0062efd12a12e17ccf2f878d784a9564f505"
+source_path = "v2db/release/gma_sdb_2.0.0-rc4"
+external_path = "release_external/gma_sdb_2.0.0-rc4 (external part as built; copied to <resources root>/<directory>/)"
+
+
+# Upstream resources of run (upstream stages): the BWA index of the pinned reference
+# (the v1 index files, not rebuilt), the spike-in FASTA and its BWA index (Hyb, Amp), the v1 spike-in BEDs and the
+# v1 Amp QC BED (MycoChase_Amp_v1.bed), copied read-only from the v1 runtime share/GMA folders (data files only,
+# no program) into <resources root>/; record <resources root>/upstream/PROVENANCE.tsv. From 2.2.1 the spike-in
+# and Amp QC files are read from the assay pack folder (same bytes; record PROVENANCE.tsv of the pack).
+
+[upstream.bwa_index_amb]
+file = "reference/NC_000962.3/NC_000962.3.fasta.amb"
+sha256 = "fbd61b25dd8e6534088a322f0d6400f96ffb61ee52064bc360d884fae747fce9"
+source = "gmawgs v1 share/GMA/MTB_H37Rv/NC_000962.3.fasta.amb (same SHA-256 in hyb, amp)"
+
+[upstream.bwa_index_ann]
+file = "reference/NC_000962.3/NC_000962.3.fasta.ann"
+sha256 = "37a7f1ed531dba818b665d341e1926cac25c1922fd0334fa1cd0794921ea3eca"
+source = "gmawgs v1 share/GMA/MTB_H37Rv/NC_000962.3.fasta.ann (same SHA-256 in hyb, amp)"
+
+[upstream.bwa_index_bwt]
+file = "reference/NC_000962.3/NC_000962.3.fasta.bwt"
+sha256 = "d198b80fe4743b5d560b0552d43e6f678316cc2ef78877f88d6cf8968d6977ee"
+source = "gmawgs v1 share/GMA/MTB_H37Rv/NC_000962.3.fasta.bwt (same SHA-256 in hyb, amp)"
+
+[upstream.bwa_index_pac]
+file = "reference/NC_000962.3/NC_000962.3.fasta.pac"
+sha256 = "2173f177a7f070a81b74004d033398685bcd0de3917b0888b0402e48281ad9b0"
+source = "gmawgs v1 share/GMA/MTB_H37Rv/NC_000962.3.fasta.pac (same SHA-256 in hyb, amp)"
+
+[upstream.bwa_index_sa]
+file = "reference/NC_000962.3/NC_000962.3.fasta.sa"
+sha256 = "253eb4ab8a84a3ace2e3e856c96c8603a1bb3d0d9cb0fbd7706316ccc15f68b1"
+source = "gmawgs v1 share/GMA/MTB_H37Rv/NC_000962.3.fasta.sa (same SHA-256 in hyb, amp)"
+
+[upstream.spikein_fasta]
+file = "gma_assay_pack_1.0.0/upstream/spikein/Spike_In.fa"
+sha256 = "a065c7cd4b5bb85679f7606a8470f07648575e2179e9e310a2ab8eda21489b46"
+source = "gmahyb v1 share/GMA/SpikeIn/Spike_In.fa (same SHA-256 in amp)"
+
+[upstream.spikein_index_amb]
+file = "gma_assay_pack_1.0.0/upstream/spikein/Spike_In.fa.amb"
+sha256 = "d504d26006ce2a81a0a3efcb4df3202b0a2df00ebc95a67344e15d4a5c670513"
+source = "gmahyb v1 share/GMA/SpikeIn/Spike_In.fa.amb (same SHA-256 in amp)"
+
+[upstream.spikein_index_ann]
+file = "gma_assay_pack_1.0.0/upstream/spikein/Spike_In.fa.ann"
+sha256 = "5c5b76f6a267363834997e0ddf8b15bb06bae56823b6a03660eb69e1fede0e68"
+source = "gmahyb v1 share/GMA/SpikeIn/Spike_In.fa.ann (same SHA-256 in amp)"
+
+[upstream.spikein_index_bwt]
+file = "gma_assay_pack_1.0.0/upstream/spikein/Spike_In.fa.bwt"
+sha256 = "d74868ecf8e879c60d72c81be021cae67c9a12735d9c8f3f627038c878d9b25d"
+source = "gmahyb v1 share/GMA/SpikeIn/Spike_In.fa.bwt (same SHA-256 in amp)"
+
+[upstream.spikein_index_pac]
+file = "gma_assay_pack_1.0.0/upstream/spikein/Spike_In.fa.pac"
+sha256 = "577a843dffde0d3a664a355406e1c733e3988b5a020af26dd0b8449f8e6bf166"
+source = "gmahyb v1 share/GMA/SpikeIn/Spike_In.fa.pac (same SHA-256 in amp)"
+
+[upstream.spikein_index_sa]
+file = "gma_assay_pack_1.0.0/upstream/spikein/Spike_In.fa.sa"
+sha256 = "f0cd6a6fb6404ad24ed0e343b6a68b504470fc939c461b45b8c962c669efabc6"
+source = "gmahyb v1 share/GMA/SpikeIn/Spike_In.fa.sa (same SHA-256 in amp)"
+
+[upstream.spikein_bed_hyb]
+file = "gma_assay_pack_1.0.0/upstream/spikein/SpikeIn_hyb.bed"
+sha256 = "457fec090079d8809e62cdbe8073f2020110b132e90fdf16df2ef26c84d84738"
+source = "gmahyb v1 share/GMA/SpikeIn.bed"
+
+[upstream.spikein_bed_amp]
+file = "gma_assay_pack_1.0.0/upstream/spikein/SpikeIn_amp.bed"
+sha256 = "f4d60dc9cfb63682bdc8b56430906ada39422e6c0f286a50f80ea299b8c69a7f"
+source = "gmaamp v1 share/GMA/SpikeIn.bed"
+
+[upstream.amp_v1_bed]
+file = "gma_assay_pack_1.0.0/upstream/amp/MycoChase_Amp_v1.bed"
+sha256 = "2b07752f65dba7cd52043e1d828307543090114a572935f87373238dae0a39d9"
+source = "gmaamp v1 share/GMA/MycoChase_Amp_v1.bed"
+
+# SpoTyping fixed environment (D11): the package set of the v1 GMA_spo environments (wgs, hyb,
+# amp identical; 128 packages: SpoTyping 2.1 hdfd78af_4, BLAST 2.17.0 h66d330f_0, Python 2.7.18 h42bf7aa_3),
+# built offline on 2026-11-24 with conda create --offline --copy --no-deps from the local package files the v1
+# environments were made from (SHA-256 128/128 equal to the v1 conda-meta records). Checked at run start: the
+# lock table of the prefix's conda-meta (resources.env_lock_text) must have lock_sha256 (the table is
+# env/gma_spo_v2.lock.tsv). Location (resources.environment_prefix): the setting run.spotyping_prefix, else
+# the environment variable GMA_V2_SPOTYPING_PREFIX, else this prefix; a relative prefix is a folder next to
+# the main environment (the laboratory installation: envs/gma_spo_v2 beside envs/gma_v2_dev).
+[environments.spotyping]
+prefix = "gma_spo_v2"
+lock_file = "env/gma_spo_v2.lock.tsv"
+lock_sha256 = "c9508e6626b04d1a39213bf06a47b4ed0242341dfd805946ef503a612c7b3700"
+version = "2.1"
+source = "v1 GMA_spo environments (wgs, hyb, amp) conda-meta; the local package files they were made from"

@@ -1,0 +1,11 @@
+# Keys-off check (v2.2 keys = v2.1.0 behaviour), WGS. Test configuration only (PI 12-03 night decision 19):
+# gmawgs <command> --config tests/configs/keys_off_v2_1_wgs.toml ... sets every v2.2 key that the WGS profile
+# turns on back to its v2.1 value. With it the decision files equal v2.1.0 for the same inputs, except the
+# seven QC columns implemented in v2.2 (spec v2.6 8 item 24), which the comparison leaves out.
+"large_deletion.breakpoint_rule" = false
+"large_deletion.breakpoint_scope" = "not_assessable"
+"large_deletion.lineage_associated_deletions" = ""
+"large_deletion.depth_qc_rule" = false
+"coinfection.ntm_allele_rule" = "off"
+"species.not_in_database_rule" = false
+"upstream.filtered_fastq_fallback" = "none"

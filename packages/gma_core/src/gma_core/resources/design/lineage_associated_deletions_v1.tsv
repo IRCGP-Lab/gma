@@ -1,0 +1,14 @@
+# Lineage-associated deletion intervals (v2.2 registration 3.2 R12; PI 2026-12-03, registration draft 4):
+# candidate 2 (gid) and the six lineage-undetermined repeats; candidate 1 (ethA) is not listed.
+# NC_000962.3, 1-based. Each interval is the span of its group of definite partial-deletion events (smallest
+# start - largest end; terminal 1 R12 list, counted from the v2.1.0 outputs before results). A deletion whose
+# low-depth region has both ends within large_deletion.lineage_associated_window (50 bp) of an interval of its
+# gene is not used for R. The lineage, events and note columns are information only.
+gene	start	end	lineage	events	note
+gid	4407901	4408042	lineage4.3.3 x3; lineage4.5 x1	4	candidate 2
+fbiB	3641910	3642030	not determined x4; lineage4.1.2.1 x2	6	lineage-undetermined repeat
+fbiB	3641916	3642070	not determined x3	3	lineage-undetermined repeat
+fbiB	3642137	3642377	not determined x3	3	lineage-undetermined repeat
+pepQ	2859886	2860183	not determined x4; lineage4.1.2.1 x1	5	lineage-undetermined repeat
+pepQ	2860108	2860196	not determined x3; lineage4.1.2.1 x1	4	lineage-undetermined repeat
+tlyA	1917974	1918149	not determined x4; lineage4.1.2.1 x1	5	lineage-undetermined repeat

@@ -1,0 +1,7 @@
+# source: GMA_Codex 7f02d9c00e8db04a6851ff7ee25500f499e09b97:v2db/handoff/handoff_v2db_20261119/v1_to_v2_output_map_r5.tsv; English rendering of r5 plus the r6 changes
+change	rows	description	basis
+R6-1	r5:92; new after r5:92	TB-Profiler removed from v2: no execution option, no TBP_ columns	§80
+R6-2	r5:11	F10 Note values of the summary table	§79, §81
+R6-3	r5:3; r5:4; r5:5; r5:7; r5:8; r5:9; r5:10; r5:36; r5:38; r5:39; r5:40; r5:41; r5:42	Values when Bracken produced no result (species not determined)	§81 (F15)
+R6-4	new after r5:11; new after r5:79	Possible mixed or contaminated sample: summary Note and report QC section	§81
+R6-5	new after r5:92	New development file <batch>.low_depth_assessability.tsv (F13 stage 1)	§72, §79, §81

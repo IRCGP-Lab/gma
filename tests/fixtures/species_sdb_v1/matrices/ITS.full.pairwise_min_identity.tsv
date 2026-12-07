@@ -1,0 +1,35 @@
+species_a	species_b	min_identity	max_identity	aligned_length	n_allele_pairs
+Mycobacterium abscessus subsp. abscessus	Mycobacterium abscessus subsp. bolletii	100.000	100.000	297	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium abscessus subsp. massiliense	98.993	98.993	298	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium avium subsp. avium	76.415	76.415	106	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium fortuitum subsp. fortuitum	90.196	90.196	51	4
+Mycobacterium abscessus subsp. abscessus	Mycobacterium intracellulare subsp. chimaera	77.358	77.358	106	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium kansasii	76.147	76.147	109	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium persicum	75.455	75.455	110	2
+Mycobacterium abscessus subsp. abscessus	Mycobacterium tuberculosis	79.245	79.245	106	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium abscessus subsp. massiliense	98.993	98.993	298	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium avium subsp. avium	76.415	76.415	106	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium fortuitum subsp. fortuitum	90.196	90.196	51	4
+Mycobacterium abscessus subsp. bolletii	Mycobacterium intracellulare subsp. chimaera	77.358	77.358	106	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium kansasii	76.147	76.147	109	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium persicum	75.455	75.455	110	2
+Mycobacterium abscessus subsp. bolletii	Mycobacterium tuberculosis	79.245	79.245	106	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium avium subsp. avium	76.415	76.415	106	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium fortuitum subsp. fortuitum	90.196	90.196	51	4
+Mycobacterium abscessus subsp. massiliense	Mycobacterium intracellulare subsp. chimaera	77.358	77.358	106	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium kansasii	76.147	76.147	109	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium persicum	75.455	75.455	110	2
+Mycobacterium abscessus subsp. massiliense	Mycobacterium tuberculosis	79.245	79.245	106	2
+Mycobacterium avium subsp. avium	Mycobacterium fortuitum subsp. fortuitum	94.231	94.231	52	4
+Mycobacterium avium subsp. avium	Mycobacterium intracellulare subsp. chimaera	94.286	94.286	280	2
+Mycobacterium avium subsp. avium	Mycobacterium kansasii	86.667	86.667	210	2
+Mycobacterium avium subsp. avium	Mycobacterium persicum	88.152	88.152	211	2
+Mycobacterium avium subsp. avium	Mycobacterium tuberculosis	82.075	82.075	212	2
+Mycobacterium fortuitum subsp. fortuitum	Mycobacterium intracellulare subsp. chimaera	94.231	94.231	52	4
+Mycobacterium fortuitum subsp. fortuitum	Mycobacterium tuberculosis	84.615	84.615	65	4
+Mycobacterium intracellulare subsp. chimaera	Mycobacterium kansasii	86.463	86.463	229	2
+Mycobacterium intracellulare subsp. chimaera	Mycobacterium persicum	84.553	84.553	246	2
+Mycobacterium intracellulare subsp. chimaera	Mycobacterium tuberculosis	83.491	83.491	212	2
+Mycobacterium kansasii	Mycobacterium persicum	92.029	92.029	276	2
+Mycobacterium kansasii	Mycobacterium tuberculosis	85.199	85.199	277	2
+Mycobacterium persicum	Mycobacterium tuberculosis	85.036	85.036	274	2

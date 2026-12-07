@@ -1,0 +1,81 @@
+# conda package "gma": the GMA v2 engine (gma-core) and its three assay commands gmawgs, gmahyb and gmaamp.
+# Built offline from a release snapshot (conda build conda/recipes/gma); published on the conda channel shyun.
+# Run requirements: the tool versions of the engine pins (gma_core/resources/pins.toml [tools]) and the
+# versions of the environment lock env/gma_v2_dev.lock.tsv (conda package bracken 3.1 reports Bracken v3.0.1).
+# Not included: the SpoTyping environment (env/gma_spo_v2.lock.tsv; WGS and Hyb run), the databases and the
+# resource folder (--resources or GMA_V2_RESOURCES), and the Hyb/Amp assay pack (not public; requested via
+# GitHub Issues, template "Assay pack request"). The v1 packages gmahyb and gmaamp give commands of the
+# same names: install this package in its own environment.
+# Every run requirement except python is pinned to the exact version of the lock (==): the engine compares
+# the versions the tools report with its pins (preflight, found == expected), and a pin without == also takes
+# later patch releases (samtools, bcftools and htslib 1.23.1 on conda-forge and bioconda, 2026-12-07).
+# htslib, pysam and libdeflate: versions of the lock; builds not pinned. With the channel indexes of
+# conda-forge and bioconda the lock builds fit together (htslib 1.23 h566b1c6_0 and pysam 0.23.3
+# py312hf5ad864_3 take libdeflate below 1.27 there; the files themselves still carry the original ranges, 1.22
+# and 1.25, which a channel indexed from the files alone reports as a conflict).
+# wget is not used by the engine and is not a requirement of this package (kraken2 and blast bring it).
+{% set version = "2.2.1" %}
+
+package:
+  name: gma
+  version: {{ version }}
+
+source:
+  path: ../../..
+
+build:
+  noarch: python
+  number: 0
+  script:
+    - {{ PYTHON }} -m pip install --no-deps --no-build-isolation -vv packages/gma_core packages/gmawgs packages/gmahyb packages/gmaamp
+  entry_points:
+    - gmawgs = gmawgs.cli:main
+    - gmahyb = gmahyb.cli:main
+    - gmaamp = gmaamp.cli:main
+
+requirements:
+  host:
+    - python 3.12.*
+    - pip
+    - setuptools
+  run:
+    - python 3.12.*
+    - pysam ==0.23.3
+    - jinja2 ==3.1.6
+    - fonttools ==4.69.1
+    - weasyprint ==70.0
+    - bwa ==0.7.19
+    - samtools ==1.23
+    - bcftools ==1.23
+    - htslib ==1.23
+    - libdeflate ==1.26
+    - snpeff ==5.2
+    - kraken2 ==2.17.1
+    - bracken ==3.1
+    - cutadapt ==5.2
+    - fastqc ==0.12.1
+    - bedtools ==2.31.1
+    - seqkit ==2.12.0
+    - minimap2 ==2.31
+    - blast ==2.17.0
+    - skesa ==2.5.1
+    - skani ==0.4.0
+    - openjdk ==25.0.1
+    - perl ==5.32.1
+
+test:
+  imports:
+    - gma_core
+    - gmawgs
+    - gmahyb
+    - gmaamp
+  commands:
+    - gmawgs --version
+    - gmahyb --version
+    - gmaamp --version
+
+about:
+  home: https://github.com/IRCGP-Lab/gma
+  license: GPL-3.0-or-later
+  license_file: LICENSE
+  summary: GMA v2 - tuberculosis drug-resistance and species analysis from WGS, hybrid-capture and amplicon reads

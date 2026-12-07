@@ -1,0 +1,6 @@
+group_id	group_report_name	member_species	assay_scope	evidence	exception_rule	version
+MTBC	Mycobacterium tuberculosis complex	Mycobacterium tuberculosis	all	literature:§87		v1
+MAC	Mycobacterium avium complex	Mycobacterium avium subsp. avium;Mycobacterium intracellulare;Mycobacterium intracellulare subsp. chimaera	all	literature:§87	chimaera_requires_ITS	v1
+MABC	Mycobacterium abscessus complex	Mycobacterium abscessus subsp. abscessus;Mycobacterium abscessus subsp. bolletii;Mycobacterium abscessus subsp. massiliense	all	literature:§87	abscessus_subspecies_wgs_or_setting	v1
+MKC	Mycobacterium kansasii complex	Mycobacterium kansasii;Mycobacterium persicum	all	literature:§87		v1
+FORT	Mycobacterium fortuitum group	Mycobacterium fortuitum subsp. fortuitum	all	literature:§87		v1

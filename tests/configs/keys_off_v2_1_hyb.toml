@@ -1,0 +1,8 @@
+# Keys-off check (v2.2 keys = v2.1.0 behaviour), Hyb. Test configuration only (PI 12-03 night decision 19);
+# see keys_off_v2_1_wgs.toml. species.not_in_database_rule stays true (the Hyb value since v2.1).
+"large_deletion.breakpoint_rule" = false
+"large_deletion.breakpoint_scope" = "not_assessable"
+"large_deletion.lineage_associated_deletions" = ""
+"large_deletion.depth_qc_rule" = false
+"coinfection.ntm_allele_rule" = "off"
+"upstream.filtered_fastq_fallback" = "none"

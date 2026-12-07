@@ -1,0 +1,431 @@
+taxid	name	rank
+1762	Mycobacteriaceae	family
+1763	Mycobacterium	genus
+1764	Mycobacterium avium	species
+1765	Mycobacterium tuberculosis variant bovis	biotype
+1766	Mycolicibacterium fortuitum	species
+1767	Mycobacterium intracellulare	species
+1768	Mycobacterium kansasii	species
+1769	Mycobacterium leprae	species
+1770	Mycobacterium avium subsp. paratuberculosis	subspecies
+1771	Mycolicibacterium phlei	species
+1772	Mycolicibacterium smegmatis	species
+1773	Mycobacterium tuberculosis	species
+1774	Mycobacteroides chelonae	species
+1775	Mycobacterium cookii	species
+1778	Mycobacterium gordonae	species
+1780	Mycobacterium malmoense	species
+1781	Mycobacterium marinum	species
+1784	Mycobacterium simiae	species
+1788	Mycolicibacter terrae	species
+1789	Mycobacterium xenopi	species
+1791	Mycolicibacterium aurum	species
+1792	Mycolicibacterium chitae	species
+1793	Mycolicibacterium fallax	species
+1794	Mycolicibacterium gadium	species
+1795	Mycolicibacterium neoaurum	species
+1796	Mycolicibacterium senegalense	species
+1797	Mycolicibacterium thermoresistibile	species
+1799	Mycolicibacterium aichiense	species
+1800	Mycolicibacterium chubuense	species
+1801	Mycolicibacterium diernhoferi	species
+1802	Mycolicibacterium farcinogenes	species
+1804	Mycolicibacterium gilvum	species
+1806	Mycobacterium tuberculosis variant microti	biotype
+1807	Mycolicibacterium obuense	species
+1809	Mycobacterium ulcerans	species
+1810	Mycolicibacterium vaccae	species
+28045	Mycobacterium celatum	species
+28047	Mycolicibacterium confluentis	species
+29311	Mycobacterium haemophilum	species
+29314	Mycolicibacter hiberniae	species
+33892	Mycobacterium tuberculosis variant bovis BCG	no rank
+33894	Mycobacterium tuberculosis variant africanum	biotype
+35617	Mycobacterium intracellulare subsp. intracellulare	subspecies
+36809	Mycobacteroides abscessus	species
+36813	Mycolicibacterium pulveris	species
+36814	Mycolicibacterium rhodesiae	species
+39687	Mycolicibacterium austroafricanum	species
+39688	Mycolicibacterium duvalii	species
+39689	Mycobacterium gallinarum	species
+39691	Mycolicibacterium moriokaense	species
+39692	Mycolicibacterium parafortuitum	species
+39694	Mycolicibacterium poriferae	species
+39695	Mycolicibacterium tokaiense	species
+43348	Mycobacterium branderi	species
+44010	Mycobacterium conspicuum	species
+44282	Mycobacterium avium subsp. silvaticum	subspecies
+44454	Mycobacterium avium subsp. avium	subspecies
+46351	Mycolicibacterium hassiacum	species
+53376	Mycobacterium heidelbergense	species
+53462	Mycolicibacterium mageritense	species
+56689	Mycolicibacterium mucogenicum	species
+59750	Mycolicibacterium wolinskyi	species
+67081	Mycolicibacterium alvei	species
+77643	Mycobacterium tuberculosis complex	species group
+78331	Mycobacterium canetti	species
+83262	Mycobacteroides immunogenum	species
+83331	Mycobacterium tuberculosis CDC1551	strain
+83332	Mycobacterium tuberculosis H37Rv	strain
+85693	Mycolicibacterium monacense	species
+85968	Mycolicibacterium brumae	species
+98668	Mycolicibacterium septicum	species
+110505	Mycobacterium heckeshornense	species
+110539	Mycolicibacterium vanbaalenii	species
+115862	Mycobacterium tuberculosis variant caprae	biotype
+117567	Mycolicibacterium frederiksbergense	species
+120793	Mycobacterium avium complex (MAC)	species group
+120959	Mycobacterium kubicae	species
+126673	Mycolicibacterium doricum	species
+133549	Mycobacterium shottsii	species
+134601	Mycolicibacterium goodii	species
+141349	Mycobacterium lentiflavum	species
+144549	Mycolicibacterium fortuitum subsp. fortuitum	subspecies
+146017	Mycolicibacterium boenickei	species
+146021	Mycolicibacterium houstonense	species
+152142	Mycolicibacterium holsaticum	species
+169765	Mycobacterium lacus	species
+182785	Mycobacterium tuberculosis subsp. tuberculosis	subspecies
+185642	Mycobacterium parmense	species
+212765	Mycolicibacterium madagascariense	species
+212767	Mycobacterium sp. JS623	species
+216594	Mycobacterium marinum M	strain
+216929	Mycolicibacterium psychrotolerans	species
+220927	Mycobacterium saskatchewanense	species
+222805	Mycobacterium intracellulare subsp. chimaera	subspecies
+233413	Mycobacterium tuberculosis variant bovis AF2122/97	strain
+243243	Mycobacterium avium 104	strain
+246196	Mycolicibacterium smegmatis MC2 155	strain
+258505	Mycolicibacterium fluoranthenivorans	species
+261524	Mycobacterium liflandii	species
+262316	Mycobacterium avium subsp. paratuberculosis K-10	strain
+265949	Mycobacterium pseudoshottsii	species
+272631	Mycobacterium leprae TN	strain
+278137	Mycolicibacterium gilvum Spyr1	strain
+292462	Mycobacterium florentinum	species
+318424	Mycolicibacterium rufum	species
+319705	Mycobacteroides abscessus subsp. bolletii	subspecies
+319706	Mycolicibacterium phocaicum	species
+319707	Mycolicibacterium aubagnense	species
+336982	Mycobacterium tuberculosis F11	strain
+339268	Mycobacterium colombiense	species
+350058	Mycolicibacterium vanbaalenii PYR-1	strain
+362242	Mycobacterium ulcerans Agy99	strain
+370524	Mycolicibacterium pallens	species
+370526	Mycolicibacterium rutilum	species
+386911	Mycobacterium seoulense	species
+388459	Mycolicibacterium crocinum	species
+395095	Mycobacterium tuberculosis str. Haarlem	strain
+398694	Mycobacterium shinjukuense	species
+404941	Mycobacteroides salmoniphilum	species
+410289	Mycobacterium tuberculosis variant bovis BCG str. Pasteur 1173P2	strain
+413996	Mycobacterium tuberculosis variant bovis BCG str. Moreau RDJ	strain
+419947	Mycobacterium tuberculosis H37Ra	strain
+439334	Mycobacterium avium subsp. hominissuis	subspecies
+443149	Mycobacterium tuberculosis CCDC5079	strain
+443150	Mycobacterium tuberculosis CCDC5180	strain
+444597	Mycolicibacterium insubricum	species
+459420	Mycobacterium marinum DL240490	strain
+459424	Mycobacterium liflandii 128FXT	strain
+459858	Mycobacterium noviomagense	species
+470076	Mycobacterium stomatepiae	species
+478433	Mycobacterium tuberculosis KZN 4207	strain
+478434	Mycobacterium tuberculosis KZN 1435	strain
+478435	Mycobacterium tuberculosis KZN 605	strain
+480418	Mycobacterium lepromatosis	species
+482462	Mycobacterium dioxanotrophicus	species
+486698	Mycobacterium riyadhense	species
+487521	Mycobacterium intracellulare ATCC 13950	strain
+512402	Mycolicibacter heraklionensis	species
+557599	Mycobacterium kansasii ATCC 12478	strain
+560555	Mycobacterium mantenii	species
+561007	Mycobacteroides abscessus ATCC 19977	strain
+561275	Mycobacterium tuberculosis variant bovis BCG str. Tokyo 172	strain
+564198	Mycolicibacterium bacteremicum	species
+572418	Mycobacterium tuberculosis variant africanum GM041182	strain
+577492	Mycobacterium paraterrae	species
+590652	Mycobacterium paraseoulense	species
+652616	Mycobacterium tuberculosis str. Erdman = ATCC 35801	strain
+659019	Mycobacterium tuberculosis W-148	strain
+663886	Mycobacterium tuberculosis KZN R506	strain
+663887	Mycobacterium tuberculosis KZN V2475	strain
+670516	Mycobacteroides	genus
+700508	Mycolicibacterium neoaurum VKM Ac-1815D	strain
+701042	Mycobacterium marseillense	species
+707235	Mycobacterium tuberculosis CTRI-2	strain
+710421	Mycolicibacterium chubuense NBB4	strain
+710685	Mycolicibacterium rhodesiae NBB3	strain
+717522	Mycobacterium tuberculosis variant bovis BCG str. Mexico	strain
+722731	Mycobacterium shigaense	species
+747367	Mycobacterium tuberculosis HN878	strain
+747368	Mycobacterium tuberculosis X122	strain
+747369	Mycobacterium tuberculosis R1207	strain
+757417	Mycobacterium tuberculosis H37RvAE	no rank
+757418	Mycobacterium tuberculosis H37RvMA	no rank
+757419	Mycobacterium tuberculosis H37RvCO	no rank
+757421	Mycobacterium tuberculosis H37RvLP	no rank
+758802	Mycolicibacterium litorale	species
+761804	Mycobacterium europaeum	species
+875328	Mycolicibacter sinensis	species
+882098	Mycobacterium tuberculosis S96-129	strain
+882099	Mycobacterium tuberculosis BTB05-552	strain
+882100	Mycobacterium tuberculosis BTB05-559	strain
+886343	Mycobacterium spongiae	species
+912594	Mycolicibacterium iranicum	species
+1001714	Mycobacteroides abscessus subsp. massiliense CCUG 48898 = JCM 15300	strain
+1008298	Mycobacterium leprae Kyoto-2	strain
+1010834	Mycobacterium tuberculosis HKBS1	strain
+1010835	Mycobacterium tuberculosis BT2	strain
+1010836	Mycobacterium tuberculosis BT1	strain
+1010838	Mycobacterium avium subsp. paratuberculosis S397	strain
+1041522	Mycobacterium colombiense CECT 3035	strain
+1048245	Mycobacterium canettii CIPT 140010059	strain
+1069220	Mycolicibacillus koreensis	species
+1069221	Mycolicibacillus parakoreensis	species
+1069227	Mycobacterium sp. MOTT-90	species
+1073531	Mycolicibacter	genus
+1087469	Mycobacteroides abscessus subsp. bolletii INCQS 00594	strain
+1091046	Mycobacteroides abscessus subsp. bolletii BD	strain
+1097669	Mycobacterium tuberculosis UT205	strain
+1118379	Mycolicibacter minnesotensis	species
+1122247	Mycolicibacterium hassiacum DSM 44199	strain
+1124626	Mycobacterium ulcerans subsp. shinshuense	subspecies
+1131442	Mycobacterium marinum E11	strain
+1132508	Mycobacteroides abscessus UC22	strain
+1136880	Mycobacterium pseudoshottsii JCM 15466	strain
+1138382	Mycobacterium intracellulare MOTT-02	strain
+1138383	Mycobacterium paraintracellulare	species
+1138871	Mycobacterium intracellulare subsp. yongonense 05-1390	strain
+1138877	Mycobacterium tuberculosis 7199-99	strain
+1168066	Mycobacteroides abscessus subsp. bolletii F1725	strain
+1168287	Mycobacterium sp. MOTT36Y	species
+1168288	Mycobacterium sp. H4Y	species
+1185650	Mycobacteroides abscessus subsp. abscessus	subspecies
+1198627	Mycobacteroides abscessus subsp. massiliense str. GO 06	strain
+1199187	Mycobacterium avium subsp. paratuberculosis MAP4	strain
+1202450	Mycobacterium haemophilum DSM 44634	strain
+1203599	Mycobacterium intracellulare subsp. yongonense	subspecies
+1205674	Mycobacterium canettii CIPT 140070010	strain
+1205675	Mycobacterium canettii CIPT 140070008	strain
+1205676	Mycobacterium canettii CIPT 140060008	strain
+1205677	Mycobacterium canettii CIPT 140070017	strain
+1206780	Mycobacterium tuberculosis variant bovis BCG str. Korea 1168P	strain
+1214063	Mycobacterium intracellulare M.i.198	strain
+1214915	Mycolicibacterium smegmatis MKD8	strain
+1226751	Mycolicibacterium monacense DSM 44395	strain
+1226752	Mycolicibacterium holsaticum DSM 44478 = JCM 12374	strain
+1226753	Mycolicibacterium mucogenicum DSM 44124	strain
+1229671	Mycobacterium avium subsp. hominissuis TH135	strain
+1232724	Mycobacterium intracellulare subsp. intracellulare MTCC 9506	strain
+1246119	Mycobacterium canettii CIPT 140070002	strain
+1246120	Mycobacterium canettii CIPT 140070005	strain
+1246121	Mycobacterium canettii CIPT 140070013	strain
+1246634	Mycobacterium canettii CIPT 140070007	strain
+1249101	Mycolicibacterium celeriflavum	species
+1249615	Mycobacterium tuberculosis K	strain
+1262525	Mycobacterium tuberculosis PanR0201	strain
+1262526	Mycobacterium tuberculosis PanR0802	strain
+1262529	Mycobacterium tuberculosis PanR1005	strain
+1266446	Mycobacterium tuberculosis PanR0704	strain
+1286180	Mycolicibacterium sediminis	species
+1286181	Mycolicibacterium arabiense	species
+1303024	Mycobacteroides abscessus subsp. bolletii 50594	strain
+1305738	Mycobacterium orygis	species
+1306401	Mycobacteroides abscessus subsp. bolletii CRM-0020	strain
+1306414	Mycobacterium tuberculosis EAI5	strain
+1334047	Mycobacterium tuberculosis TRS1	strain
+1334048	Mycobacterium tuberculosis TRS2	strain
+1334050	Mycobacterium tuberculosis TRS4	strain
+1334051	Mycobacterium tuberculosis TRS5	strain
+1334052	Mycobacterium tuberculosis TRS6	strain
+1334053	Mycobacterium tuberculosis TRS7	strain
+1334054	Mycobacterium tuberculosis TRS8	strain
+1334055	Mycobacterium tuberculosis TRS9	strain
+1334056	Mycobacterium tuberculosis TRS10	strain
+1334057	Mycobacterium tuberculosis TRS11	strain
+1334058	Mycobacterium tuberculosis TRS12	strain
+1334059	Mycobacterium tuberculosis TRS13	strain
+1334060	Mycobacterium tuberculosis TRS14	strain
+1334061	Mycobacterium tuberculosis TRS15	strain
+1334062	Mycobacterium tuberculosis TRS16	strain
+1334063	Mycobacterium tuberculosis TRS17	strain
+1334064	Mycobacterium tuberculosis TRS18	strain
+1334065	Mycobacterium tuberculosis TRS19	strain
+1334066	Mycobacterium tuberculosis TRS20	strain
+1334067	Mycobacterium tuberculosis TRS21	strain
+1334068	Mycobacterium tuberculosis TRS22	strain
+1334069	Mycobacterium tuberculosis TRS23	strain
+1334070	Mycobacterium tuberculosis TRS24	strain
+1334071	Mycobacterium tuberculosis TRS25	strain
+1334072	Mycobacterium tuberculosis TRS26	strain
+1334073	Mycobacterium tuberculosis TRS27	strain
+1334074	Mycobacterium tuberculosis TRS28	strain
+1334075	Mycobacterium tuberculosis TRS29	strain
+1334076	Mycobacterium tuberculosis 1821ADB35	strain
+1334077	Mycobacterium tuberculosis 1821ADB36	strain
+1334078	Mycobacterium tuberculosis 1821ADB37	strain
+1334079	Mycobacterium tuberculosis 1821ADB38	strain
+1334080	Mycobacterium tuberculosis 1821ADB40	strain
+1334081	Mycobacterium tuberculosis 1821ADB41	strain
+1334082	Mycobacterium tuberculosis 1821ADB42	strain
+1334083	Mycobacterium tuberculosis 1821ADB44	strain
+1334084	Mycobacterium tuberculosis 1821ADB45	strain
+1341711	Mycobacterium tuberculosis PanR0202	strain
+1344043	Mycobacterium tuberculosis PanR0203	strain
+1344044	Mycobacterium tuberculosis PanR0205	strain
+1344045	Mycobacterium tuberculosis PanR0206	strain
+1344046	Mycobacterium tuberculosis PanR0207	strain
+1344047	Mycobacterium tuberculosis PanR0208	strain
+1344048	Mycobacterium tuberculosis PanR0209	strain
+1346765	Mycobacterium tuberculosis PanR0412	strain
+1346766	Mycobacterium tuberculosis PanR0411	strain
+1346767	Mycobacterium tuberculosis PanR0410	strain
+1346768	Mycobacterium tuberculosis PanR0409	strain
+1346770	Mycobacterium tuberculosis PanR0407	strain
+1346771	Mycobacterium tuberculosis PanR0405	strain
+1346772	Mycobacterium tuberculosis PanR0404	strain
+1346773	Mycobacterium tuberculosis PanR0403	strain
+1346774	Mycobacterium tuberculosis PanR0402	strain
+1346775	Mycobacterium tuberculosis PanR0401	strain
+1346776	Mycobacterium tuberculosis PanR0317	strain
+1346777	Mycobacterium tuberculosis PanR0316	strain
+1346778	Mycobacterium tuberculosis PanR0315	strain
+1346779	Mycobacterium tuberculosis PanR0314	strain
+1346780	Mycobacterium tuberculosis PanR0313	strain
+1346781	Mycobacterium tuberculosis PanR0311	strain
+1346782	Mycobacterium tuberculosis PanR0309	strain
+1346783	Mycobacterium tuberculosis PanR0308	strain
+1346784	Mycobacterium tuberculosis PanR0307	strain
+1346785	Mycobacterium tuberculosis PanR0306	strain
+1346786	Mycobacterium tuberculosis PanR0305	strain
+1346787	Mycobacterium tuberculosis PanR0304	strain
+1346788	Mycobacterium tuberculosis PanR0301	strain
+1352570	Mycobacterium tuberculosis PanR0501	strain
+1352571	Mycobacterium tuberculosis PanR0503	strain
+1352572	Mycobacterium tuberculosis PanR0505	strain
+1352574	Mycobacterium tuberculosis PanR0602	strain
+1352575	Mycobacterium tuberculosis PanR0603	strain
+1352576	Mycobacterium tuberculosis PanR0604	strain
+1352577	Mycobacterium tuberculosis PanR0605	strain
+1352578	Mycobacterium tuberculosis PanR0606	strain
+1352579	Mycobacterium tuberculosis PanR0607	strain
+1352580	Mycobacterium tuberculosis PanR0609	strain
+1352581	Mycobacterium tuberculosis PanR0610	strain
+1352582	Mycobacterium tuberculosis PanR0611	strain
+1352583	Mycobacterium tuberculosis PanR0702	strain
+1352584	Mycobacterium tuberculosis PanR0703	strain
+1352585	Mycobacterium tuberculosis PanR0707	strain
+1352586	Mycobacterium tuberculosis PanR0708	strain
+1352587	Mycobacterium tuberculosis PanR0801	strain
+1352588	Mycobacterium tuberculosis PanR0803	strain
+1352589	Mycobacterium tuberculosis PanR0804	strain
+1352590	Mycobacterium tuberculosis PanR0805	strain
+1352591	Mycobacterium tuberculosis PanR0902	strain
+1352592	Mycobacterium tuberculosis PanR0903	strain
+1352593	Mycobacterium tuberculosis PanR0904	strain
+1352594	Mycobacterium tuberculosis PanR0906	strain
+1352595	Mycobacterium tuberculosis PanR0907	strain
+1352596	Mycobacterium tuberculosis PanR0908	strain
+1352597	Mycobacterium tuberculosis PanR0909	strain
+1352598	Mycobacterium tuberculosis PanR1006	strain
+1352599	Mycobacterium tuberculosis PanR1007	strain
+1352600	Mycobacterium tuberculosis PanR1101	strain
+1354275	Mycolicibacterium vaccae 95051	strain
+1389713	Mycobacterium paragordonae	species
+1427372	Mycobacterium tuberculosis variant microti OV254	strain
+1427516	Mycobacterium tuberculosis 49-02	strain
+1430326	Mycobacterium decipiens	species
+1431246	Mycolicibacterium anyangense	species
+1437856	Mycobacterium tuberculosis H37RvSiena	no rank
+1445606	Mycobacterium tuberculosis str. Kurono	strain
+1452723	Mycobacterium tuberculosis 18b	strain
+1460372	Mycobacteroides chelonae CCUG 47445	strain
+1520670	[Mycobacterium] stephanolepidis	species
+1534348	Mycolicibacterium sarraceniae	species
+1534349	Mycolicibacterium helvum	species
+1545728	Mycobacterium sp. EPa45	species
+1547487	Mycobacterium sp. ELW1	species
+1552759	Mycolicibacterium grossiae	species
+1578165	Mycobacteroides saopaulense	species
+1682113	Mycobacterium adipatum	species
+1719132	Mycobacterium vicinigordonae	species
+1795032	Mycolicibacter virginiensis	species
+1866885	Mycolicibacterium	genus
+1936029	Mycobacterium sp. MS1601	species
+1962118	Mycobacteroides abscessus subsp. massiliense	subspecies
+1968788	Mycolicibacterium sp. CBMA 213	species
+2024612	Mycolicibacterium sp. P9-64	species
+2024615	Mycolicibacterium sp. P1-18	species
+2094119	Mycobacterium basiliense	species
+2099321	[Mycobacterium] chelonae subsp. chelonae	subspecies
+2099693	Mycobacterium sp. ITM-2016-00318	species
+2099694	Mycobacterium sp. ITM-2016-00317	species
+2099695	Mycobacterium sp. ITM-2016-00316	species
+2126281	Mycolicibacillus	genus
+2249310	Mycobacterium simiae complex	species group
+2320850	Mycolicibacterium sp.	species
+2480908	[Mycobacterium] chelonae subsp. gwanakae	subspecies
+2487344	Mycolicibacterium nivoides	species
+2492438	Mycobacterium novum	species
+2583589	Mycobacterium tuberculosis complex sp. N0052	species
+2583590	Mycobacterium tuberculosis complex sp. N0072	species
+2583591	Mycobacterium tuberculosis complex sp. N0153	species
+2583592	Mycobacterium tuberculosis complex sp. N0155	species
+2583593	Mycobacterium tuberculosis complex sp. N0157	species
+2583631	Mycobacterium tuberculosis complex sp. N0145	species
+2618759	unclassified Mycobacteroides	no rank
+2636767	unclassified Mycolicibacterium	no rank
+2642494	unclassified Mycobacterium	no rank
+2675523	Mycobacterium sp. DL440	species
+2675524	Mycobacterium sp. DL592	species
+2736649	Mycolicibacterium mengxianglii	species
+2738409	Mycobacterium ostraviense	species
+2750823	unclassified Mycobacterium tuberculosis complex	no rank
+2755560	Mycolicibacterium sp. TY66	species
+2759662	Mycolicibacterium sp. TY81	species
+2761578	Mycolicibacterium baixiangningiae	species
+2775496	Mycobacterium senriense	species
+2857058	Mycobacterium sp. SMC-2	species
+2857059	Mycobacterium sp. SMC-4	species
+2857060	Mycobacterium sp. SMC-8	species
+2867005	Mycobacterium sp. IDR2000157661	species
+2903536	Mycobacterium sp. 20KCMC460	species
+2908837	Mycolicibacterium sp. YH-1	species
+2943498	Candidatus Mycobacterium methanotrophicum	species
+2973093	Mycolicibacterium sp. yt	species
+2973594	Mycolicibacterium sp. jd	species
+2975989	Mycobacterium sp. NBC_00419	species
+2991728	Mycobacterium sp. Aquia_213	species
+2991729	Mycobacterium sp. Aquia_216	species
+2993898	Mycobacterium ulcerans group	species group
+3023370	Mycolicibacterium sp. TUM20985	species
+3027808	Candidatus Mycobacterium wuenschmannii	species
+3037257	Mycobacterium sp. 5-140-3-2	species
+3042316	Mycobacterium sp. 5-140-3-1	species
+3042317	Mycobacterium sp. 3-98	species
+3042319	Mycobacterium sp. 2-64	species
+3042320	Mycolicibacterium sp. ND9-15	species
+3056937	Mycolicibacterium sp. HK-90	species
+3064284	[Mycobacterium] wendilense	species
+3064286	[Mycobacterium] burgundiense	species
+3064287	[Mycobacterium] kokjensenii	species
+3064288	[Mycobacterium] holstebronense	species
+3073562	Mycobacterium sp. Z3061	species
+3074106	Mycobacteroides sp. PCS013	species
+3122055	Mycobacterium sp. AMU20-3851	species
+3145017	Mycobacterium sp. DL	species
+3289775	Mycobacterium hainanense	species
+3317307	Mycobacterium sp. G7A2	species
+3378074	Mycolicibacterium sp. SCSIO 43805	species
+3378087	Mycobacterium sp. M23085	species
+3385967	Mycobacterium sp. SMC-16	species
+3385968	Mycobacterium sp. SMC-14	species
+3385969	Mycobacterium sp. SMC-11	species
+3391399	Mycobacterium sp. PDNC021	species
+3402633	Mycobacterium sp. smrl_JER01	species
+3404117	Mycobacterium sp. WMMD1722	species
+3410264	Mycolicibacterium wolinskyi str. Jessa 2025	strain
+3434110	Mycolicibacterium sp. ELW1	species
+3434945	Mycolicibacterium sp. ELW1-p	species
+3457577	Mycobacterium sp. Dal123C01	species
+3457578	Mycolicibacterium sp. Dal123E01	species

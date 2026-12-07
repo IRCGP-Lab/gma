@@ -1,0 +1,6 @@
+# Ruff settings for scripts/: the repository settings (../pyproject.toml) plus one file exception.
+extend = "../pyproject.toml"
+
+[lint.per-file-ignores]
+# Installer self-check, kept byte-identical to the copy run in release gate G8 (PI 12-06, option A).
+"gma_selfcheck.py" = ["E501", "F401"]

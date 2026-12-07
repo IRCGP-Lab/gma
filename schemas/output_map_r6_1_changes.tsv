@@ -1,0 +1,9 @@
+# source: GMA_Codex 7f02d9c00e8db04a6851ff7ee25500f499e09b97:v2db/handoff/handoff_v2db_20261119/v1_to_v2_output_map_r5.tsv; English rendering of r5 plus the r6 changes
+# r6.1: schemas/output_map_r6.tsv (sha256 3cbe86beae8576f9a69761a3e19f0b4e8b6294f358dda6285a03cfdb8eea8bdf) plus the r6.1 changes (§83)
+change	rows	description	basis
+R6.1-1	Position	variants.tsv Position: same-codon merging condition	§83 (MNV, §81 F14 revised)
+R6.1-2	VAF	variants.tsv VAF: allele-specific AD; merged same-codon row by fragments	§77 (VAF definition); §83
+R6.1-3	Lineage_score; Lineage_second; Lineage_score_gap; Lineage_markers_used	Summary lineage columns: score, second lineage, score gap, markers used	§75, §83
+R6.1-4	Main_lineage; Sub_lineage	Lineage abstention values of Main_lineage and Sub_lineage	§74, §83
+R6.1-5	CSQ_check	CSQ_check N/A: downstream of an in-frame indel; same-codon SNVs reported separately	§83
+R6.1-6	Note (mixed flag); Note	Notes: M. bovis PZA note (drug_calls); mixed-flag threshold T per assay	§83
